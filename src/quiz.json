@@ -1,0 +1,2030 @@
+[
+ {
+  "id": "30dd3b72",
+  "q": "Who created the G-virus?",
+  "a": "William Birkin",
+  "w": [
+   "Albert Wesker",
+   "James Marcus",
+   "Alexander Ashford"
+  ],
+  "d": 1,
+  "x": "Birkin injected himself with it in RE2 and became G."
+ },
+ {
+  "id": "275d9c7e",
+  "q": "Which virus did Alexia Ashford develop?",
+  "a": "T-Veronica",
+  "w": [
+   "G-virus",
+   "Uroboros",
+   "t-Abyss"
+  ],
+  "d": 1,
+  "x": "Named after her ancestor, Veronica Ashford."
+ },
+ {
+  "id": "72a89319",
+  "q": "Which virus is at the center of Resident Evil 5?",
+  "a": "Uroboros",
+  "w": [
+   "T-Veronica",
+   "C-virus",
+   "t-Abyss"
+  ],
+  "d": 1,
+  "x": "Wesker planned to spread it worldwide."
+ },
+ {
+  "id": "5fd5b998",
+  "q": "Which virus is the threat in Resident Evil 6?",
+  "a": "C-virus",
+  "w": [
+   "T-virus",
+   "Uroboros",
+   "G-virus"
+  ],
+  "d": 1,
+  "x": "Developed by Neo-Umbrella under Carla Radames."
+ },
+ {
+  "id": "053da84c",
+  "q": "Which virus drives Revelations?",
+  "a": "t-Abyss",
+  "w": [
+   "T-Veronica",
+   "Uroboros",
+   "C-virus"
+  ],
+  "d": 1,
+  "x": "It's built from a deep-sea fish virus."
+ },
+ {
+  "id": "d2989a42",
+  "q": "What parasite controls the villagers in Resident Evil 4?",
+  "a": "Las Plagas",
+  "w": [
+   "The T-virus",
+   "The Mold",
+   "Uroboros"
+  ],
+  "d": 1,
+  "x": "Ancient parasites dug up by Los Illuminados."
+ },
+ {
+  "id": "736d135d",
+  "q": "What's the cult in Resident Evil 4 called?",
+  "a": "Los Illuminados",
+  "w": [
+   "Los Ganados",
+   "The Connections",
+   "Il Veltro"
+  ],
+  "d": 1,
+  "x": "Ganados is what the infected villagers are called."
+ },
+ {
+  "id": "5f78a3ef",
+  "q": "Who founded Umbrella with Edward Ashford and James Marcus?",
+  "a": "Oswell E. Spencer",
+  "w": [
+   "Albert Wesker",
+   "Alexander Ashford",
+   "Derek Simmons"
+  ],
+  "d": 2,
+  "x": "Spencer's mansion is the setting of RE1."
+ },
+ {
+  "id": "604e46ca",
+  "q": "Which villain in Resident Evil 0 controls leeches?",
+  "a": "James Marcus",
+  "w": [
+   "Oswell E. Spencer",
+   "William Birkin",
+   "Albert Wesker"
+  ],
+  "d": 2,
+  "x": "Umbrella's co-founder, long thought dead."
+ },
+ {
+  "id": "758b5927",
+  "q": "Which company is behind the events of Resident Evil 5?",
+  "a": "Tricell",
+  "w": [
+   "Umbrella",
+   "H.C.F.",
+   "WilPharma"
+  ],
+  "d": 1,
+  "x": "Excella Gionne runs its African operations."
+ },
+ {
+  "id": "119ac705",
+  "q": "Who is Albert Wesker's son?",
+  "a": "Jake Muller",
+  "w": [
+   "Piers Nivans",
+   "Steve Burnside",
+   "Billy Coen"
+  ],
+  "d": 1,
+  "x": "He's playable in Resident Evil 6."
+ },
+ {
+  "id": "0ddec82f",
+  "q": "Who is Wesker's 'sister' and the villain of Revelations 2?",
+  "a": "Alex Wesker",
+  "w": [
+   "Excella Gionne",
+   "Mother Miranda",
+   "Carla Radames"
+  ],
+  "d": 2,
+  "x": "One of the Wesker Children."
+ },
+ {
+  "id": "2b7d76e1",
+  "q": "Which terrorist group is behind Revelations?",
+  "a": "Il Veltro",
+  "w": [
+   "Neo-Umbrella",
+   "Los Illuminados",
+   "The Connections"
+  ],
+  "d": 2,
+  "x": "They attacked the floating city of Terragrigia."
+ },
+ {
+  "id": "c3e37c6c",
+  "q": "Which floating city was destroyed in Revelations' backstory?",
+  "a": "Terragrigia",
+  "w": [
+   "Lanshiang",
+   "Kijuju",
+   "Tall Oaks"
+  ],
+  "d": 2,
+  "x": "It was destroyed using its own solar weapon."
+ },
+ {
+  "id": "60c690b5",
+  "q": "Who is the villain of Resident Evil Village?",
+  "a": "Mother Miranda",
+  "w": [
+   "Eveline",
+   "Alcina Dimitrescu",
+   "Karl Heisenberg"
+  ],
+  "d": 1,
+  "x": "She rules the four lords."
+ },
+ {
+  "id": "4b23e321",
+  "q": "What's Lady Dimitrescu's first name?",
+  "a": "Alcina",
+  "w": [
+   "Donna",
+   "Mira",
+   "Daniela"
+  ],
+  "d": 2,
+  "x": "Her daughters are Bela, Cassandra and Daniela."
+ },
+ {
+  "id": "ce67956d",
+  "q": "Which Village lord talks through a doll named Angie?",
+  "a": "Donna Beneviento",
+  "w": [
+   "Salvatore Moreau",
+   "Karl Heisenberg",
+   "Alcina Dimitrescu"
+  ],
+  "d": 1,
+  "x": "House Beneviento is the game's scariest stretch for many players."
+ },
+ {
+  "id": "54620b0a",
+  "q": "What's Heisenberg's first name?",
+  "a": "Karl",
+  "w": [
+   "Werner",
+   "Klaus",
+   "Otto"
+  ],
+  "d": 2,
+  "x": "Karl Heisenberg, master of magnetism."
+ },
+ {
+  "id": "49331e7f",
+  "q": "Which RE7 character is the bioweapon behind the Baker family?",
+  "a": "Eveline",
+  "w": [
+   "Mia",
+   "Zoe",
+   "Rose"
+  ],
+  "d": 1,
+  "x": "E-Series, made by The Connections."
+ },
+ {
+  "id": "ceb50fb0",
+  "q": "Who is Ethan Winters' wife?",
+  "a": "Mia",
+  "w": [
+   "Zoe",
+   "Rose",
+   "Jessica"
+  ],
+  "d": 1,
+  "x": "Her disappearance is why Ethan goes to Louisiana."
+ },
+ {
+  "id": "19a84e20",
+  "q": "What's the name of Ethan's daughter?",
+  "a": "Rosemary",
+  "w": [
+   "Eveline",
+   "Sherry",
+   "Zoe"
+  ],
+  "d": 1,
+  "x": "Rose stars in Shadows of Rose."
+ },
+ {
+  "id": "db0c3174",
+  "q": "In which US state is Resident Evil 7 set?",
+  "a": "Louisiana",
+  "w": [
+   "Texas",
+   "Alabama",
+   "Mississippi"
+  ],
+  "d": 1,
+  "x": "The Baker estate is in Dulvey."
+ },
+ {
+  "id": "8a001052",
+  "q": "What's the family in Resident Evil 7 called?",
+  "a": "The Bakers",
+  "w": [
+   "The Ashfords",
+   "The Winters",
+   "The Burtons"
+  ],
+  "d": 1,
+  "x": "Jack, Marguerite, Lucas and Zoe."
+ },
+ {
+  "id": "3aab2706",
+  "q": "Who is Sherry Birkin's mother?",
+  "a": "Annette Birkin",
+  "w": [
+   "Ada Wong",
+   "Alexia Ashford",
+   "Natalia Korda"
+  ],
+  "d": 1,
+  "x": "She was a researcher alongside William."
+ },
+ {
+  "id": "e4a3adf6",
+  "q": "Who is Alexia Ashford's twin brother?",
+  "a": "Alfred Ashford",
+  "w": [
+   "Alexander Ashford",
+   "Steve Burnside",
+   "Edward Ashford"
+  ],
+  "d": 1,
+  "x": "Rockfort Island's commander."
+ },
+ {
+  "id": "6a853ca4",
+  "q": "What does HUNK's nickname, earned for always surviving, translate to?",
+  "a": "Mr. Death",
+  "w": [
+   "Mr. X",
+   "The Wolf",
+   "The Ghost"
+  ],
+  "d": 2,
+  "x": "He's the 'Grim Reaper' of Umbrella's security service."
+ },
+ {
+  "id": "cbdcb608",
+  "q": "Who was Leon's former mentor and an enemy in Resident Evil 4?",
+  "a": "Jack Krauser",
+  "w": [
+   "Luis Sera",
+   "Ramón Salazar",
+   "Ingrid Hunnigan"
+  ],
+  "d": 1,
+  "x": "Krauser and Leon served together in Operation Javier."
+ },
+ {
+  "id": "20e49adf",
+  "q": "Who is Leon's radio contact in Resident Evil 4?",
+  "a": "Ingrid Hunnigan",
+  "w": [
+   "Ada Wong",
+   "Helena Harper",
+   "Rebecca Chambers"
+  ],
+  "d": 1,
+  "x": "She's back in the RE4 remake too."
+ },
+ {
+  "id": "69f3d9d3",
+  "q": "Who leads Los Illuminados in Resident Evil 4?",
+  "a": "Osmund Saddler",
+  "w": [
+   "Ramón Salazar",
+   "Bitores Mendez",
+   "Jack Krauser"
+  ],
+  "d": 1,
+  "x": "Saddler is the cult's leader."
+ },
+ {
+  "id": "7c416b63",
+  "q": "Who is the castellan of the castle in Resident Evil 4?",
+  "a": "Ramón Salazar",
+  "w": [
+   "Bitores Mendez",
+   "Luis Sera",
+   "Osmund Saddler"
+  ],
+  "d": 1,
+  "x": "He's the eighth castellan."
+ },
+ {
+  "id": "2fa2af4f",
+  "q": "Who is the village chief in Resident Evil 4?",
+  "a": "Bitores Mendez",
+  "w": [
+   "Osmund Saddler",
+   "Luis Sera",
+   "Ramón Salazar"
+  ],
+  "d": 1,
+  "x": "He's also the first big boss fight."
+ },
+ {
+  "id": "f203ff3f",
+  "q": "Who did Luis Sera work for before Resident Evil 4?",
+  "a": "Umbrella",
+  "w": [
+   "Tricell",
+   "The Connections",
+   "H.C.F."
+  ],
+  "d": 3,
+  "x": "He was a researcher at Umbrella's European branch."
+ },
+ {
+  "id": "6c0cbbe0",
+  "q": "Who is the National Security Advisor behind Resident Evil 6?",
+  "a": "Derek Simmons",
+  "w": [
+   "Glenn Arias",
+   "Morgan Lansdale",
+   "Neil Fisher"
+  ],
+  "d": 2,
+  "x": "He leads The Family."
+ },
+ {
+  "id": "051816b0",
+  "q": "Who says 'You were almost a Jill sandwich!'?",
+  "a": "Barry Burton",
+  "w": [
+   "Chris Redfield",
+   "Albert Wesker",
+   "Brad Vickers"
+  ],
+  "d": 1,
+  "x": "Resident Evil (1996), right after a ceiling trap."
+ },
+ {
+  "id": "de1f95e1",
+  "q": "Who calls Jill 'the master of unlocking'?",
+  "a": "Barry Burton",
+  "w": [
+   "Chris Redfield",
+   "Albert Wesker",
+   "Rebecca Chambers"
+  ],
+  "d": 1,
+  "x": "He hands her a lockpick to go with it."
+ },
+ {
+  "id": "c8fd3402",
+  "q": "Where does 'Itchy. Tasty.' come from?",
+  "a": "The Keeper's Diary",
+  "w": [
+   "Chris's journal",
+   "The Plant 42 report",
+   "A note from Forest Speyer"
+  ],
+  "d": 1,
+  "x": "The last line of a slowly infected keeper's diary in RE1."
+ },
+ {
+  "id": "c7b1e204",
+  "q": "What does S.T.A.R.S. stand for?",
+  "a": "Special Tactics And Rescue Service",
+  "w": [
+   "Special Training And Recon Squad",
+   "Strategic Tactical Armed Response Squad",
+   "Special Tactics And Recovery Service"
+  ],
+  "d": 2,
+  "x": "Raccoon City's elite police unit."
+ },
+ {
+  "id": "a3a703b0",
+  "q": "Which S.T.A.R.S. member flies away and leaves Alpha Team in RE1's opening?",
+  "a": "Brad Vickers",
+  "w": [
+   "Barry Burton",
+   "Joseph Frost",
+   "Kevin Ryman"
+  ],
+  "d": 1,
+  "x": "Fans call him 'Chickenheart'."
+ },
+ {
+  "id": "d7012747",
+  "q": "Which S.T.A.R.S. member is killed by dogs in RE1's intro?",
+  "a": "Joseph Frost",
+  "w": [
+   "Brad Vickers",
+   "Kenneth Sullivan",
+   "Richard Aiken"
+  ],
+  "d": 2,
+  "x": "That attack drives Alpha Team into the mansion."
+ },
+ {
+  "id": "046d215e",
+  "q": "The first zombie in RE1 is feeding on which Bravo Team member?",
+  "a": "Kenneth Sullivan",
+  "w": [
+   "Richard Aiken",
+   "Forest Speyer",
+   "Edward Dewey"
+  ],
+  "d": 2,
+  "x": "The famous head-turn scene."
+ },
+ {
+  "id": "4616ea70",
+  "q": "Which S.T.A.R.S. team was Rebecca Chambers on?",
+  "a": "Bravo",
+  "w": [
+   "Alpha",
+   "Delta",
+   "Charlie"
+  ],
+  "d": 1,
+  "x": "She's the team's medic."
+ },
+ {
+  "id": "7ac4c4c1",
+  "q": "Who led S.T.A.R.S. Bravo Team?",
+  "a": "Enrico Marini",
+  "w": [
+   "Albert Wesker",
+   "Barry Burton",
+   "Kenneth Sullivan"
+  ],
+  "d": 2,
+  "x": "Wesker was the overall captain and led Alpha."
+ },
+ {
+  "id": "1ede000e",
+  "q": "What was Albert Wesker's position in S.T.A.R.S.?",
+  "a": "Captain",
+  "w": [
+   "Pilot",
+   "Medic",
+   "Weapons specialist"
+  ],
+  "d": 1,
+  "x": "He led Alpha Team in person."
+ },
+ {
+  "id": "6f8566e6",
+  "q": "What's the name of the S.T.A.R.S. custom handgun?",
+  "a": "Samurai Edge",
+  "w": [
+   "Lightning Hawk",
+   "Red9",
+   "Punisher"
+  ],
+  "d": 1,
+  "x": "Built by Kendo's gun shop."
+ },
+ {
+  "id": "56e7aa08",
+  "q": "Which revolver does Barry Burton carry?",
+  "a": "Colt Python .357 Magnum",
+  "w": [
+   "Desert Eagle",
+   "Lightning Hawk",
+   "Broken Butterfly"
+  ],
+  "d": 2,
+  "x": "He's the team's weapons expert."
+ },
+ {
+  "id": "948a9618",
+  "q": "What's the giant plant boss in RE1 called?",
+  "a": "Plant 42",
+  "w": [
+   "Plant 43",
+   "Yawn",
+   "Neptune"
+  ],
+  "d": 1,
+  "x": "Jill can beat it with V-JOLT."
+ },
+ {
+  "id": "556493b9",
+  "q": "What's the giant snake in RE1 called?",
+  "a": "Yawn",
+  "w": [
+   "Neptune",
+   "Lisa",
+   "Plant 42"
+  ],
+  "d": 1,
+  "x": "It can poison you, so keep a blue herb."
+ },
+ {
+  "id": "ea04b7cb",
+  "q": "What's the giant shark in RE1 called?",
+  "a": "Neptune",
+  "w": [
+   "Yawn",
+   "Plant 42",
+   "Black Tiger"
+  ],
+  "d": 2,
+  "x": "Found in the aqua ring of the lab."
+ },
+ {
+  "id": "6b4bf486",
+  "q": "When does the Mansion Incident take place?",
+  "a": "July 1998",
+  "w": [
+   "September 1998",
+   "October 1998",
+   "December 1998"
+  ],
+  "d": 2,
+  "x": "Raccoon City falls two months later."
+ },
+ {
+  "id": "a3ccea81",
+  "q": "Who is Rebecca Chambers's partner in Resident Evil 0?",
+  "a": "Billy Coen",
+  "w": [
+   "Richard Aiken",
+   "Edward Dewey",
+   "Enrico Marini"
+  ],
+  "d": 1,
+  "x": "A former Marine on his way to execution."
+ },
+ {
+  "id": "20ebaff7",
+  "q": "Resident Evil 0 begins on what?",
+  "a": "A train",
+  "w": [
+   "A plane",
+   "A ship",
+   "A bus"
+  ],
+  "d": 1,
+  "x": "The Ecliptic Express."
+ },
+ {
+  "id": "ed0ed66e",
+  "q": "What's the train in Resident Evil 0 called?",
+  "a": "Ecliptic Express",
+  "w": [
+   "Arklay Limited",
+   "Raccoon Express",
+   "Spencer Line"
+  ],
+  "d": 2,
+  "x": "It belongs to Umbrella."
+ },
+ {
+  "id": "072476e5",
+  "q": "What do you need to save at a typewriter in classic Resident Evil?",
+  "a": "An ink ribbon",
+  "w": [
+   "A save disk",
+   "A typewriter key",
+   "A cassette tape"
+  ],
+  "d": 1,
+  "x": "RE7's Madhouse brings back the idea with cassette tapes."
+ },
+ {
+  "id": "9d3c237f",
+  "q": "On its own, what does a red herb do?",
+  "a": "Nothing: it boosts a green herb",
+  "w": [
+   "Fully heals you",
+   "Cures poison",
+   "Raises max health"
+  ],
+  "d": 1,
+  "x": "Mix it with green for a full heal."
+ },
+ {
+  "id": "86fe3f5d",
+  "q": "What does a blue herb do?",
+  "a": "Cures poison",
+  "w": [
+   "Heals more than green",
+   "Raises max health",
+   "Boosts damage"
+  ],
+  "d": 1,
+  "x": "Mix it in to cure poison and heal at once."
+ },
+ {
+  "id": "0b35cf52",
+  "q": "In Resident Evil 4, what does a yellow herb do?",
+  "a": "Raises your maximum health",
+  "w": [
+   "Cures poison",
+   "Speeds you up",
+   "Doubles ammo"
+  ],
+  "d": 2,
+  "x": "Combine it with green and red for a big boost."
+ },
+ {
+  "id": "347bfdbf",
+  "q": "Who directed the original Resident Evil 2 (1998)?",
+  "a": "Hideki Kamiya",
+  "w": [
+   "Hideo Kojima",
+   "Shinji Mikami",
+   "Hiroyuki Kobayashi"
+  ],
+  "d": 2,
+  "x": "Shinji Mikami produced it. Hideo Kojima made Metal Gear Solid that same year."
+ },
+ {
+  "id": "176b731a",
+  "q": "Who directed the original Resident Evil (1996)?",
+  "a": "Shinji Mikami",
+  "w": [
+   "Hideo Kojima",
+   "Hideki Kamiya",
+   "Tokuro Fujiwara"
+  ],
+  "d": 1,
+  "x": "He also directed Resident Evil 4."
+ },
+ {
+  "id": "57f65c50",
+  "q": "In Resident Evil 2, it's Leon's first day as what?",
+  "a": "A Raccoon City police officer",
+  "w": [
+   "A S.T.A.R.S. member",
+   "A U.S. government agent",
+   "An Umbrella guard"
+  ],
+  "d": 1,
+  "x": "Worst first day ever."
+ },
+ {
+  "id": "b97032cc",
+  "q": "Who is Claire Redfield looking for in Resident Evil 2?",
+  "a": "Her brother, Chris",
+  "w": [
+   "Her father",
+   "Sherry Birkin",
+   "Leon Kennedy"
+  ],
+  "d": 1,
+  "x": "Chris left Raccoon City after RE1."
+ },
+ {
+  "id": "dda55d4a",
+  "q": "What's the Tyrant that stalks you in Resident Evil 2 nicknamed?",
+  "a": "Mr. X",
+  "w": [
+   "Nemesis",
+   "Ustanak",
+   "Pursuer"
+  ],
+  "d": 1,
+  "x": "The hat came later, in the remake."
+ },
+ {
+  "id": "45a7a6b9",
+  "q": "What word does Nemesis keep growling?",
+  "a": "\"S.T.A.R.S.\"",
+  "w": [
+   "\"Brains\"",
+   "\"Jill\"",
+   "\"Umbrella\""
+  ],
+  "d": 1,
+  "x": "He was sent to wipe out the surviving S.T.A.R.S. members."
+ },
+ {
+  "id": "8826b4af",
+  "q": "Which Umbrella division developed Nemesis?",
+  "a": "Umbrella Europe",
+  "w": [
+   "Umbrella USA",
+   "Umbrella Africa",
+   "Umbrella's Rockfort lab"
+  ],
+  "d": 3,
+  "x": "The Nemesis-T Type came out of its lab in France."
+ },
+ {
+  "id": "9f4117f9",
+  "q": "Who does Carlos Oliveira work for in RE3?",
+  "a": "U.B.C.S.",
+  "w": [
+   "S.T.A.R.S.",
+   "B.S.A.A.",
+   "U.S.S."
+  ],
+  "d": 1,
+  "x": "Umbrella's mercenary rescue unit."
+ },
+ {
+  "id": "95d3506d",
+  "q": "What does U.B.C.S. stand for?",
+  "a": "Umbrella Biohazard Countermeasure Service",
+  "w": [
+   "Umbrella Bio-Combat Squad",
+   "United Biohazard Containment Service",
+   "Umbrella Bioweapon Control Squad"
+  ],
+  "d": 2,
+  "x": "Mostly mercenaries with records Umbrella could exploit."
+ },
+ {
+  "id": "1f3d583b",
+  "q": "How was Raccoon City destroyed?",
+  "a": "A missile strike ordered by the U.S. government",
+  "w": [
+   "An Umbrella self-destruct system",
+   "A dam bursting",
+   "A chemical fire"
+  ],
+  "d": 1,
+  "x": "Sterilization by nuclear missile."
+ },
+ {
+  "id": "d5078696",
+  "q": "On what date was Raccoon City destroyed?",
+  "a": "October 1, 1998",
+  "w": [
+   "September 28, 1998",
+   "July 24, 1998",
+   "December 24, 1998"
+  ],
+  "d": 2,
+  "x": "RE3 starts on September 28."
+ },
+ {
+  "id": "97bb8f58",
+  "q": "Who is the chief of the Raccoon City Police Department?",
+  "a": "Brian Irons",
+  "w": [
+   "Marvin Branagh",
+   "Ben Bertolucci",
+   "Robert Kendo"
+  ],
+  "d": 1,
+  "x": "The RPD building used to be an art museum, which explains the statues."
+ },
+ {
+  "id": "26767af5",
+  "q": "What does Ben Bertolucci do for a living?",
+  "a": "He's a journalist",
+  "w": [
+   "He's a cop",
+   "He's a scientist",
+   "He's a mechanic"
+  ],
+  "d": 2,
+  "x": "He's locked in the RPD cells digging into Irons."
+ },
+ {
+  "id": "95f2f5dd",
+  "q": "What's the first name of Kendo, the gun shop owner?",
+  "a": "Robert",
+  "w": [
+   "Brian",
+   "Marvin",
+   "Joe"
+  ],
+  "d": 2,
+  "x": "He made the Samurai Edge."
+ },
+ {
+  "id": "e309b456",
+  "q": "Who does Ada Wong say she's looking for in Resident Evil 2?",
+  "a": "Her boyfriend, John",
+  "w": [
+   "Her father",
+   "Sherry Birkin",
+   "Annette Birkin"
+  ],
+  "d": 3,
+  "x": "John was an Umbrella researcher at the mansion."
+ },
+ {
+  "id": "b96b14a0",
+  "q": "Which boss in Resident Evil 2 (1998) do you beat with a gas tank?",
+  "a": "A giant alligator",
+  "w": [
+   "G (Birkin)",
+   "Mr. X",
+   "A giant moth"
+  ],
+  "d": 1,
+  "x": "Shoot the tank once it's in its mouth."
+ },
+ {
+  "id": "ed094710",
+  "q": "In Resident Evil 2 (1998), what's written on the back of Claire's jacket?",
+  "a": "Made in Heaven",
+  "w": [
+   "Let Me Live",
+   "S.T.A.R.S.",
+   "Born to Kill"
+  ],
+  "d": 3,
+  "x": "'Let Me Live' is on her vest in Code: Veronica."
+ },
+ {
+  "id": "108fb3e6",
+  "q": "HUNK stars in which Resident Evil 2 bonus mode?",
+  "a": "The 4th Survivor",
+  "w": [
+   "The Mercenaries",
+   "Ghost Survivors",
+   "Raid Mode"
+  ],
+  "d": 1,
+  "x": "Ghost Survivors is a different bonus mode from the 2019 remake."
+ },
+ {
+  "id": "ee23ce2f",
+  "q": "Which food item is playable in Resident Evil 2's bonus mode?",
+  "a": "Tofu",
+  "w": [
+   "A sandwich",
+   "Onigiri",
+   "A herb"
+  ],
+  "d": 1,
+  "x": "The To-fu Survivor, armed only with a knife."
+ },
+ {
+  "id": "8a466ca3",
+  "q": "Which game debuted The Mercenaries mode?",
+  "a": "Resident Evil 3: Nemesis",
+  "w": [
+   "Resident Evil 4",
+   "Resident Evil 2",
+   "Code: Veronica"
+  ],
+  "d": 2,
+  "x": "Called 'Operation: Mad Jackal' there."
+ },
+ {
+  "id": "e6c4dc4e",
+  "q": "Which game introduced the quick 180-degree turn?",
+  "a": "Resident Evil 3: Nemesis",
+  "w": [
+   "Resident Evil 2",
+   "Code: Veronica",
+   "Resident Evil 4"
+  ],
+  "d": 2,
+  "x": "Along with the dodge."
+ },
+ {
+  "id": "14f56c6d",
+  "q": "In RE3 (1999), what's the giant worm boss called?",
+  "a": "Grave Digger",
+  "w": [
+   "Neptune",
+   "Yawn",
+   "Drain Deimos"
+  ],
+  "d": 2,
+  "x": "It ambushes you in the park and the cemetery."
+ },
+ {
+  "id": "f800e351",
+  "q": "Code: Veronica is mostly set on which island?",
+  "a": "Rockfort Island",
+  "w": [
+   "Sheena Island",
+   "Arklay Island",
+   "Isla Muerta"
+  ],
+  "d": 1,
+  "x": "An Umbrella prison island."
+ },
+ {
+  "id": "9f35a089",
+  "q": "Which game is set on Sheena Island?",
+  "a": "Resident Evil Survivor",
+  "w": [
+   "Code: Veronica",
+   "Revelations 2",
+   "Dead Aim"
+  ],
+  "d": 2,
+  "x": "Umbrella secretly ran the whole town."
+ },
+ {
+  "id": "a4499e7d",
+  "q": "Code: Veronica first launched on which console?",
+  "a": "Sega Dreamcast",
+  "w": [
+   "PlayStation 2",
+   "Nintendo GameCube",
+   "PlayStation"
+  ],
+  "d": 1,
+  "x": "The PS2 got Code: Veronica X later."
+ },
+ {
+  "id": "8e73bddf",
+  "q": "Which Resident Evil came out on the Game Boy Color?",
+  "a": "Resident Evil Gaiden",
+  "w": [
+   "Resident Evil Survivor",
+   "Resident Evil: Dead Aim",
+   "Resident Evil: Revival Selection"
+  ],
+  "d": 1,
+  "x": "Leon and Barry on a cruise ship."
+ },
+ {
+  "id": "b2cea3f5",
+  "q": "What's the cruise ship in Resident Evil Gaiden called?",
+  "a": "Starlight",
+  "w": [
+   "Queen Zenobia",
+   "Spencer Rain",
+   "Queen Dido"
+  ],
+  "d": 3,
+  "x": "Queen Zenobia is the ship in Revelations."
+ },
+ {
+  "id": "cf480874",
+  "q": "What's Resident Evil: Dead Aim called in Japan?",
+  "a": "Gun Survivor 4",
+  "w": [
+   "Gun Survivor 2",
+   "Biohazard Outbreak",
+   "Biohazard Dead Shot"
+  ],
+  "d": 3,
+  "x": "Gun Survivor 3 was Dino Stalker."
+ },
+ {
+  "id": "9d014ddb",
+  "q": "What was special about the North American release of Resident Evil Survivor?",
+  "a": "It dropped light-gun support",
+  "w": [
+   "It was rated for all ages",
+   "It had no zombies",
+   "It was online-only"
+  ],
+  "d": 3,
+  "x": "Japan and Europe kept it."
+ },
+ {
+  "id": "93386465",
+  "q": "Which feature of The Mercenaries 3D made players angry?",
+  "a": "You couldn't delete your save",
+  "w": [
+   "It needed online every time",
+   "It had no music",
+   "Only one character was playable"
+  ],
+  "d": 2,
+  "x": "Used copies stayed full of someone else's progress."
+ },
+ {
+  "id": "5756df6a",
+  "q": "On which console did Revelations first launch?",
+  "a": "Nintendo 3DS",
+  "w": [
+   "Wii U",
+   "PlayStation Vita",
+   "Wii"
+  ],
+  "d": 1,
+  "x": "Ported to home consoles and PC in 2013."
+ },
+ {
+  "id": "6401e12f",
+  "q": "What's the ship in Revelations called?",
+  "a": "Queen Zenobia",
+  "w": [
+   "Starlight",
+   "Queen Dido",
+   "Ecliptic"
+  ],
+  "d": 2,
+  "x": "Its sister ships include the Queen Dido and Queen Semiramis."
+ },
+ {
+  "id": "9dac2988",
+  "q": "What does the Genesis device do in Revelations?",
+  "a": "It scans rooms and enemies",
+  "w": [
+   "It hacks doors",
+   "It heals you",
+   "It slows time"
+  ],
+  "d": 2,
+  "x": "Full enemy scans reward you with herbs."
+ },
+ {
+  "id": "e5cb61a9",
+  "q": "Who does Claire work for in Revelations 2?",
+  "a": "TerraSave",
+  "w": [
+   "B.S.A.A.",
+   "F.B.C.",
+   "D.S.O."
+  ],
+  "d": 2,
+  "x": "An NGO that helps victims of bioterrorism."
+ },
+ {
+  "id": "c94ed090",
+  "q": "Moira Burton is the daughter of which character?",
+  "a": "Barry Burton",
+  "w": [
+   "Chris Redfield",
+   "Brad Vickers",
+   "Albert Wesker"
+  ],
+  "d": 1,
+  "x": "She refuses to use guns."
+ },
+ {
+  "id": "457f6292",
+  "q": "Which studio developed Operation Raccoon City?",
+  "a": "Slant Six Games",
+  "w": [
+   "NeoBards",
+   "Capcom Vancouver",
+   "M4"
+  ],
+  "d": 2,
+  "x": "A Canadian studio."
+ },
+ {
+  "id": "f3250d17",
+  "q": "What's the name of the Umbrella squad you play in Operation Raccoon City?",
+  "a": "Wolfpack",
+  "w": [
+   "Hound Wolf Squad",
+   "Echo Six",
+   "Alpha Team"
+  ],
+  "d": 2,
+  "x": "Part of the Umbrella Security Service."
+ },
+ {
+  "id": "35af8c91",
+  "q": "In Resident Evil Resistance, one player plays as the…",
+  "a": "Mastermind",
+  "w": [
+   "Tyrant",
+   "Overseer",
+   "Warden"
+  ],
+  "d": 2,
+  "x": "Four survivors against one Mastermind."
+ },
+ {
+  "id": "0740f9fb",
+  "q": "What protects you from zombies in Umbrella Corps?",
+  "a": "A zombie jammer on your back",
+  "w": [
+   "A flare",
+   "A gas mask",
+   "Umbrella's logo on your armor"
+  ],
+  "d": 3,
+  "x": "Break it and every zombie comes for you."
+ },
+ {
+  "id": "34f873c4",
+  "q": "Requiem's Grace Ashcroft is the daughter of which Outbreak character?",
+  "a": "Alyssa Ashcroft",
+  "w": [
+   "Cindy Lennox",
+   "Yoko Suzuki",
+   "Monica Delaney"
+  ],
+  "d": 2,
+  "x": "Alyssa was a reporter."
+ },
+ {
+  "id": "b5939f4a",
+  "q": "What does Alyssa Ashcroft do in Outbreak?",
+  "a": "She's a journalist",
+  "w": [
+   "She's a waitress",
+   "She's a doctor",
+   "She's a student"
+  ],
+  "d": 2,
+  "x": "Cindy is the waitress, George the doctor, Yoko the student."
+ },
+ {
+  "id": "cd0051a1",
+  "q": "Where does Outbreak's first scenario begin?",
+  "a": "J's Bar",
+  "w": [
+   "Jack's Bar",
+   "Raccoon Tavern",
+   "Sam's Diner"
+  ],
+  "d": 2,
+  "x": "Outbreak starts there on the night it all goes wrong."
+ },
+ {
+  "id": "a9ca3e7e",
+  "q": "What happens when you open the inventory in Outbreak?",
+  "a": "The game keeps running",
+  "w": [
+   "The game pauses",
+   "You become invisible",
+   "The timer stops"
+  ],
+  "d": 2,
+  "x": "There's no pausing your way out of trouble."
+ },
+ {
+  "id": "716d24c1",
+  "q": "What kills you if an Outbreak scenario drags on?",
+  "a": "The virus gauge reaching 100%",
+  "w": [
+   "Running out of ink ribbons",
+   "Nemesis arriving",
+   "The building collapsing"
+  ],
+  "d": 2,
+  "x": "Infection rises the longer you play."
+ },
+ {
+  "id": "4432cc06",
+  "q": "Which Outbreak character has extra inventory slots?",
+  "a": "Yoko Suzuki",
+  "w": [
+   "Kevin Ryman",
+   "Mark Wilkins",
+   "Jim Chapman"
+  ],
+  "d": 3,
+  "x": "Her backpack."
+ },
+ {
+  "id": "0fd67787",
+  "q": "Which Outbreak character works for the subway?",
+  "a": "Jim Chapman",
+  "w": [
+   "David King",
+   "Mark Wilkins",
+   "George Hamilton"
+  ],
+  "d": 3,
+  "x": "David is a plumber, Mark a security guard."
+ },
+ {
+  "id": "98ae8501",
+  "q": "Who does Leon have to rescue in Resident Evil 4?",
+  "a": "Ashley Graham",
+  "w": [
+   "Sherry Birkin",
+   "Ada Wong",
+   "Claire Redfield"
+  ],
+  "d": 1,
+  "x": "The U.S. President's daughter."
+ },
+ {
+  "id": "c8324241",
+  "q": "Complete the Merchant's line: \"What're ya ___?\"",
+  "a": "buyin'",
+  "w": [
+   "sellin'",
+   "lookin' at",
+   "needin'"
+  ],
+  "d": 1,
+  "x": "He also tells you to come back any time, stranger."
+ },
+ {
+  "id": "77f0a0a0",
+  "q": "Which handgun in Resident Evil 4 (2005) can take a stock?",
+  "a": "Red9",
+  "w": [
+   "Blacktail",
+   "Punisher",
+   "Matilda"
+  ],
+  "d": 2,
+  "x": "The stock steadies its aim."
+ },
+ {
+  "id": "c8b1807c",
+  "q": "'Where's everyone going? Bingo?' is a misheard line from which game?",
+  "a": "Resident Evil 4",
+  "w": [
+   "Resident Evil 5",
+   "Resident Evil 6",
+   "Resident Evil Village"
+  ],
+  "d": 1,
+  "x": "The villagers are actually speaking Spanish."
+ },
+ {
+  "id": "0c9e7b61",
+  "q": "'Your right hand comes off?' Who does Leon say it to?",
+  "a": "Ramón Salazar",
+  "w": [
+   "Jack Krauser",
+   "Osmund Saddler",
+   "Bitores Mendez"
+  ],
+  "d": 2,
+  "x": "About Salazar's bodyguard, Verdugo."
+ },
+ {
+  "id": "8ff75bc8",
+  "q": "A scrapped version of Resident Evil 4 turned into which game?",
+  "a": "Devil May Cry",
+  "w": [
+   "Dino Crisis",
+   "Onimusha",
+   "Haunting Ground"
+  ],
+  "d": 1,
+  "x": "Hideki Kamiya's prototype became Dante's debut."
+ },
+ {
+  "id": "eb35e130",
+  "q": "Resident Evil 4 was first released on which console?",
+  "a": "Nintendo GameCube",
+  "w": [
+   "PlayStation 2",
+   "Xbox",
+   "PlayStation 3"
+  ],
+  "d": 1,
+  "x": "The PS2 port came out later in 2005."
+ },
+ {
+  "id": "f089de80",
+  "q": "Who is Chris's partner in Resident Evil 5?",
+  "a": "Sheva Alomar",
+  "w": [
+   "Jill Valentine",
+   "Piers Nivans",
+   "Jessica Sherawat"
+  ],
+  "d": 1,
+  "x": "A B.S.A.A. West Africa agent."
+ },
+ {
+  "id": "a6477bde",
+  "q": "Where is Resident Evil 5 set?",
+  "a": "Kijuju, Africa",
+  "w": [
+   "Lanshiang, China",
+   "Edonia, Europe",
+   "Tall Oaks, USA"
+  ],
+  "d": 1,
+  "x": "A fictional autonomous zone."
+ },
+ {
+  "id": "dd76282c",
+  "q": "What does Chris famously punch in Resident Evil 5?",
+  "a": "A boulder",
+  "w": [
+   "A Tyrant",
+   "A tank",
+   "A helicopter"
+  ],
+  "d": 1,
+  "x": "The internet never let it go."
+ },
+ {
+  "id": "eeb94785",
+  "q": "Complete Wesker's plan in RE5: 'Complete global…'",
+  "a": "saturation",
+  "w": [
+   "domination",
+   "evolution",
+   "infection"
+  ],
+  "d": 1,
+  "x": "He says it with total sincerity."
+ },
+ {
+  "id": "0385de01",
+  "q": "What does B.S.A.A. stand for?",
+  "a": "Bioterrorism Security Assessment Alliance",
+  "w": [
+   "Biohazard Special Assault Agency",
+   "Bioweapon Security And Analysis",
+   "Biological Strike And Assault Alliance"
+  ],
+  "d": 2,
+  "x": "Chris and Jill are founding members."
+ },
+ {
+  "id": "ac5b557d",
+  "q": "Who is Leon's partner in Resident Evil 6?",
+  "a": "Helena Harper",
+  "w": [
+   "Sherry Birkin",
+   "Ada Wong",
+   "Ingrid Hunnigan"
+  ],
+  "d": 1,
+  "x": "A Secret Service agent."
+ },
+ {
+  "id": "589d49d1",
+  "q": "Who partners with Chris in Resident Evil 6?",
+  "a": "Piers Nivans",
+  "w": [
+   "Jake Muller",
+   "Barry Burton",
+   "Josh Stone"
+  ],
+  "d": 1,
+  "x": "His sniper rifle is legendary."
+ },
+ {
+  "id": "88d7be05",
+  "q": "Which Chinese city does Resident Evil 6 visit?",
+  "a": "Lanshiang",
+  "w": [
+   "Tall Oaks",
+   "Edonia",
+   "Kijuju"
+  ],
+  "d": 2,
+  "x": "Tall Oaks is the American city, Edonia the European one."
+ },
+ {
+  "id": "97ad8264",
+  "q": "Which U.S. agency does Leon work for from Resident Evil 6 on?",
+  "a": "The D.S.O.",
+  "w": [
+   "The F.B.C.",
+   "The B.S.A.A.",
+   "The CIA"
+  ],
+  "d": 3,
+  "x": "The Division of Security Operations."
+ },
+ {
+  "id": "f73fc173",
+  "q": "How many campaigns does Resident Evil 6 have?",
+  "a": "Four",
+  "w": [
+   "Two",
+   "Three",
+   "Five"
+  ],
+  "d": 1,
+  "x": "Leon, Chris, Jake and Ada."
+ },
+ {
+  "id": "44de6e6c",
+  "q": "Which was the first main Resident Evil game in first person?",
+  "a": "Resident Evil 7",
+  "w": [
+   "Resident Evil Village",
+   "Resident Evil 6",
+   "Resident Evil Revelations"
+  ],
+  "d": 1,
+  "x": "Survivor and the Gun Survivor games did it earlier as spin-offs."
+ },
+ {
+  "id": "3220451a",
+  "q": "Which game first used Capcom's RE Engine?",
+  "a": "Resident Evil 7",
+  "w": [
+   "Resident Evil 2 (2019)",
+   "Resident Evil Village",
+   "Resident Evil 6"
+  ],
+  "d": 2,
+  "x": "It's been the series' engine ever since."
+ },
+ {
+  "id": "e21b6c2f",
+  "q": "What was the 2015 VR demo that hinted at RE7 called?",
+  "a": "Kitchen",
+  "w": [
+   "Beginning Hour",
+   "Maiden",
+   "Daughters"
+  ],
+  "d": 3,
+  "x": "Beginning Hour was the 2016 teaser; Maiden was Village's demo."
+ },
+ {
+  "id": "2d960367",
+  "q": "What do antique coins buy in Resident Evil 7?",
+  "a": "Permanent upgrades from birdcages",
+  "w": [
+   "Weapons from a merchant",
+   "Save tapes",
+   "Extra endings"
+  ],
+  "d": 2,
+  "x": "Steroids and a stabilizer, among others."
+ },
+ {
+  "id": "6a849843",
+  "q": "How tall is Lady Dimitrescu, according to Capcom?",
+  "a": "2.9 m (9'6\")",
+  "w": [
+   "2.3 m (7'6\")",
+   "2.5 m (8'2\")",
+   "3.4 m (11'2\")"
+  ],
+  "d": 2,
+  "x": "Hat and heels included."
+ },
+ {
+  "id": "9a5d5c2e",
+  "q": "What's the merchant in Resident Evil Village called?",
+  "a": "The Duke",
+  "w": [
+   "The Merchant",
+   "The Baron",
+   "The Count"
+  ],
+  "d": 1,
+  "x": "He'll cook you dishes for permanent upgrades."
+ },
+ {
+  "id": "af71f652",
+  "q": "What's Chris's squad in Village called?",
+  "a": "Hound Wolf Squad",
+  "w": [
+   "Wolfpack",
+   "Echo Six",
+   "Alpha Team"
+  ],
+  "d": 3,
+  "x": "Wolfpack is the Umbrella squad from Operation Raccoon City."
+ },
+ {
+  "id": "add894a9",
+  "q": "Who stars in Village's Shadows of Rose DLC?",
+  "a": "Rose Winters",
+  "w": [
+   "Mia Winters",
+   "Ethan Winters",
+   "Eveline"
+  ],
+  "d": 1,
+  "x": "Rose is grown up by the time of the DLC."
+ },
+ {
+  "id": "be114a15",
+  "q": "When was Resident Evil Requiem released?",
+  "a": "February 2026",
+  "w": [
+   "October 2025",
+   "March 2025",
+   "June 2026"
+  ],
+  "d": 2,
+  "x": "Announced at Summer Game Fest 2025."
+ },
+ {
+  "id": "77620be2",
+  "q": "Where do Crimson Heads first appear?",
+  "a": "Resident Evil (2002 remake)",
+  "w": [
+   "Resident Evil 0",
+   "Code: Veronica",
+   "Resident Evil 3: Nemesis"
+  ],
+  "d": 2,
+  "x": "Burn the bodies or they come back."
+ },
+ {
+  "id": "6dd5abf0",
+  "q": "The 2002 Resident Evil remake first launched on which console?",
+  "a": "Nintendo GameCube",
+  "w": [
+   "PlayStation 2",
+   "Xbox",
+   "Dreamcast"
+  ],
+  "d": 1,
+  "x": "PC owners waited until the 2015 HD Remaster."
+ },
+ {
+  "id": "95e01117",
+  "q": "Resident Evil 0 was originally developed for which console?",
+  "a": "Nintendo 64",
+  "w": [
+   "PlayStation",
+   "Sega Saturn",
+   "Dreamcast"
+  ],
+  "d": 2,
+  "x": "It moved to the GameCube."
+ },
+ {
+  "id": "4005e4ba",
+  "q": "Which game has no item boxes, so you drop items anywhere?",
+  "a": "Resident Evil 0",
+  "w": [
+   "Resident Evil 2",
+   "Code: Veronica",
+   "Resident Evil 3: Nemesis"
+  ],
+  "d": 1,
+  "x": "Dropped items show on the map."
+ },
+ {
+  "id": "d0252494",
+  "q": "In the RE2 remake, where is Mr. X unable to follow you?",
+  "a": "Save rooms",
+  "w": [
+   "Stairwells",
+   "Elevators",
+   "The sewers"
+  ],
+  "d": 1,
+  "x": "Your one safe haven."
+ },
+ {
+  "id": "3bf1459f",
+  "q": "How long was the RE2 remake's '1-Shot Demo'?",
+  "a": "30 minutes, once",
+  "w": [
+   "15 minutes, unlimited",
+   "1 hour, once",
+   "One area, unlimited"
+  ],
+  "d": 2,
+  "x": "The timer couldn't be reset."
+ },
+ {
+  "id": "0d806565",
+  "q": "Which game shipped bundled with Resident Evil 3 (2020)?",
+  "a": "Resistance",
+  "w": [
+   "Re:Verse",
+   "Umbrella Corps",
+   "Operation Raccoon City"
+  ],
+  "d": 2,
+  "x": "An asymmetric multiplayer game."
+ },
+ {
+  "id": "9d5bd1ca",
+  "q": "What does a perfect dodge do for Jill in the RE3 remake?",
+  "a": "Slows time and auto-aims",
+  "w": [
+   "Heals her",
+   "Stuns every enemy",
+   "Refills ammo"
+  ],
+  "d": 2,
+  "x": "Carlos gets a counter-punch instead."
+ },
+ {
+  "id": "6579b145",
+  "q": "How many copies did the RE4 remake sell in its first two days?",
+  "a": "Three million",
+  "w": [
+   "One million",
+   "Five million",
+   "Ten million"
+  ],
+  "d": 3,
+  "x": "Capcom announced it within days of launch."
+ },
+ {
+  "id": "d0b61bc6",
+  "q": "In the RE4 remake, what do blue request notes pay you in?",
+  "a": "Spinels",
+  "w": [
+   "Pesetas",
+   "Antique coins",
+   "Lei"
+  ],
+  "d": 2,
+  "x": "Trade them with the Merchant."
+ },
+ {
+  "id": "900d702e",
+  "q": "Who voices and plays Leon in the RE2 and RE4 remakes?",
+  "a": "Nick Apostolides",
+  "w": [
+   "Matthew Mercer",
+   "Paul Mercier",
+   "Johann Urb"
+  ],
+  "d": 3,
+  "x": "Matthew Mercer voiced Leon in RE6; Paul Mercier in RE4 (2005)."
+ },
+ {
+  "id": "543534d9",
+  "q": "What's Resident Evil called in Japan?",
+  "a": "Biohazard",
+  "w": [
+   "Raccoon City",
+   "Survival Horror",
+   "Umbrella"
+  ],
+  "d": 1,
+  "x": "The Western name came from an internal staff contest."
+ },
+ {
+  "id": "102920b2",
+  "q": "Why couldn't Capcom call it 'Biohazard' in the US?",
+  "a": "The name was already taken (a DOS game and a band)",
+  "w": [
+   "Test audiences hated it",
+   "Sony asked them not to",
+   "It sounded too scientific"
+  ],
+  "d": 3,
+  "x": "Hence the contest that picked 'Resident Evil'."
+ },
+ {
+  "id": "2c609232",
+  "q": "Resident Evil began as a remake of which game?",
+  "a": "Sweet Home",
+  "w": [
+   "Alone in the Dark",
+   "Clock Tower",
+   "Splatterhouse"
+  ],
+  "d": 1,
+  "x": "A 1989 Famicom horror RPG."
+ },
+ {
+  "id": "c140e85c",
+  "q": "Who directed the Japanese film that Sweet Home is based on?",
+  "a": "Kiyoshi Kurosawa",
+  "w": [
+   "Takashi Shimizu",
+   "Hideo Nakata",
+   "Takashi Miike"
+  ],
+  "d": 3,
+  "x": "The film and game both came out in 1989."
+ },
+ {
+  "id": "50373b7b",
+  "q": "What's the scrapped early version of Resident Evil 2 called by fans?",
+  "a": "Resident Evil 1.5",
+  "w": [
+   "Resident Evil 2 Zero",
+   "Resident Evil: Origins",
+   "Resident Evil 2 Beta X"
+  ],
+  "d": 2,
+  "x": "It was reportedly 60–80% done when it was cancelled."
+ },
+ {
+  "id": "919954c6",
+  "q": "Which zombie-film legend directed a Japanese TV commercial for Resident Evil 2?",
+  "a": "George A. Romero",
+  "w": [
+   "John Carpenter",
+   "Lucio Fulci",
+   "Sam Raimi"
+  ],
+  "d": 2,
+  "x": "He later wrote a rejected script for the first movie."
+ },
+ {
+  "id": "e6e14c09",
+  "q": "Which was the first Resident Evil with real-time 3D backgrounds?",
+  "a": "Code: Veronica",
+  "w": [
+   "Resident Evil 3: Nemesis",
+   "Resident Evil 4",
+   "Resident Evil 0"
+  ],
+  "d": 3,
+  "x": "Earlier games used pre-rendered backgrounds."
+ },
+ {
+  "id": "3c24536b",
+  "q": "Which was the first main Resident Evil built around two-player co-op?",
+  "a": "Resident Evil 5",
+  "w": [
+   "Resident Evil 4",
+   "Resident Evil 6",
+   "Resident Evil 0"
+  ],
+  "d": 1,
+  "x": "RE0 had two characters but no co-op."
+ },
+ {
+  "id": "40445b2f",
+  "q": "What lets Outbreak players communicate without voice chat?",
+  "a": "Ad-lib buttons",
+  "w": [
+   "A text keyboard",
+   "Emote wheels",
+   "Nothing at all"
+  ],
+  "d": 3,
+  "x": "Characters shout 'Help me!' and the like."
+ },
+ {
+  "id": "b79e40f6",
+  "q": "How was Revelations 2 first released?",
+  "a": "In four weekly episodes",
+  "w": [
+   "As a free demo",
+   "As a 3DS exclusive",
+   "As DLC for RE6"
+  ],
+  "d": 2,
+  "x": "Early 2015."
+ },
+ {
+  "id": "2f93deb6",
+  "q": "Who plays Alice in the Resident Evil films?",
+  "a": "Milla Jovovich",
+  "w": [
+   "Michelle Rodriguez",
+   "Ali Larter",
+   "Sienna Guillory"
+  ],
+  "d": 1,
+  "x": "Six films, from 2002 to 2016."
+ },
+ {
+  "id": "73770036",
+  "q": "Who directed most of the live-action Resident Evil films?",
+  "a": "Paul W.S. Anderson",
+  "w": [
+   "Alexander Witt",
+   "Russell Mulcahy",
+   "Zack Snyder"
+  ],
+  "d": 1,
+  "x": "He directed four of the six and wrote all of them."
+ },
+ {
+  "id": "e9c6a8fd",
+  "q": "Who wrote a script for the first Resident Evil film that was rejected?",
+  "a": "George A. Romero",
+  "w": [
+   "John Carpenter",
+   "Wes Craven",
+   "Sam Raimi"
+  ],
+  "d": 2,
+  "x": "His version stayed closer to the first game."
+ },
+ {
+  "id": "bdba3126",
+  "q": "What is the Red Queen in the 2002 film?",
+  "a": "An AI that controls the Hive",
+  "w": [
+   "Umbrella's CEO",
+   "A Tyrant",
+   "Alice's mother"
+  ],
+  "d": 1,
+  "x": "'You're all going to die down here.'"
+ },
+ {
+  "id": "ad1ee714",
+  "q": "Who directed Resident Evil: Apocalypse?",
+  "a": "Alexander Witt",
+  "w": [
+   "Paul W.S. Anderson",
+   "Russell Mulcahy",
+   "Johannes Roberts"
+  ],
+  "d": 3,
+  "x": "He had been a second-unit director on big action films."
+ },
+ {
+  "id": "9e6a89bf",
+  "q": "Who directed Resident Evil: Extinction?",
+  "a": "Russell Mulcahy",
+  "w": [
+   "Alexander Witt",
+   "Paul W.S. Anderson",
+   "Len Wiseman"
+  ],
+  "d": 3,
+  "x": "Best known for Highlander."
+ },
+ {
+  "id": "ecd6193d",
+  "q": "Who plays Jill Valentine in Resident Evil: Apocalypse?",
+  "a": "Sienna Guillory",
+  "w": [
+   "Milla Jovovich",
+   "Ali Larter",
+   "Hannah John-Kamen"
+  ],
+  "d": 2,
+  "x": "Hannah John-Kamen played Jill in Welcome to Raccoon City."
+ },
+ {
+  "id": "dd86b533",
+  "q": "Who plays Claire Redfield in Extinction and Afterlife?",
+  "a": "Ali Larter",
+  "w": [
+   "Kaya Scodelario",
+   "Sienna Guillory",
+   "Ruby Rose"
+  ],
+  "d": 2,
+  "x": "Kaya Scodelario played Claire in Welcome to Raccoon City."
+ },
+ {
+  "id": "c2eb9484",
+  "q": "Which Resident Evil film was shot with the 3D camera system from Avatar?",
+  "a": "Resident Evil: Afterlife",
+  "w": [
+   "Resident Evil: Extinction",
+   "Resident Evil: Retribution",
+   "Resident Evil: The Final Chapter"
+  ],
+  "d": 3,
+  "x": "The Fusion Camera System."
+ },
+ {
+  "id": "c5a35d75",
+  "q": "Who plays the Red Queen in The Final Chapter?",
+  "a": "Ever Anderson",
+  "w": [
+   "Milla Jovovich",
+   "Ruby Rose",
+   "Ali Larter"
+  ],
+  "d": 3,
+  "x": "Milla Jovovich's daughter."
+ },
+ {
+  "id": "42bb3e15",
+  "q": "Who directed Resident Evil: Welcome to Raccoon City?",
+  "a": "Johannes Roberts",
+  "w": [
+   "Paul W.S. Anderson",
+   "Zach Cregger",
+   "Mike Flanagan"
+  ],
+  "d": 2,
+  "x": "It adapts RE1 and RE2 in one night."
+ },
+ {
+  "id": "ecfa0924",
+  "q": "Who directed the 2026 Resident Evil film?",
+  "a": "Zach Cregger",
+  "w": [
+   "Johannes Roberts",
+   "Mike Flanagan",
+   "Jordan Peele"
+  ],
+  "d": 2,
+  "x": "He also made Barbarian and Weapons."
+ },
+ {
+  "id": "32b72161",
+  "q": "Who plays Albert Wesker in the Netflix series?",
+  "a": "Lance Reddick",
+  "w": [
+   "Shawn Roberts",
+   "Jason O'Mara",
+   "Tom Hopper"
+  ],
+  "d": 2,
+  "x": "Shawn Roberts played Wesker in the Anderson films."
+ },
+ {
+  "id": "6ffefded",
+  "q": "Which was the first full-length CG Resident Evil film?",
+  "a": "Degeneration",
+  "w": [
+   "Damnation",
+   "Vendetta",
+   "Death Island"
+  ],
+  "d": 1,
+  "x": "2008, produced with Sony Pictures."
+ },
+ {
+  "id": "b21b4f1a",
+  "q": "Degeneration opens with an outbreak at which airport?",
+  "a": "Harvardville Airport",
+  "w": [
+   "Raccoon International",
+   "Lanshiang Airport",
+   "Tall Oaks Airport"
+  ],
+  "d": 3,
+  "x": "WilPharma's hometown."
+ },
+ {
+  "id": "2e20b8f0",
+  "q": "Where is Resident Evil: Damnation set?",
+  "a": "The Eastern Slav Republic",
+  "w": [
+   "Edonia",
+   "Kijuju",
+   "Lanshiang"
+  ],
+  "d": 3,
+  "x": "In the middle of a civil war."
+ },
+ {
+  "id": "bb073547",
+  "q": "Which prison island is Death Island set on?",
+  "a": "Alcatraz",
+  "w": [
+   "Rockfort Island",
+   "Rikers Island",
+   "Sheena Island"
+  ],
+  "d": 1,
+  "x": "With Leon, Chris, Jill, Claire and Rebecca."
+ },
+ {
+  "id": "70a04645",
+  "q": "Where did Infinite Darkness premiere?",
+  "a": "Netflix",
+  "w": [
+   "Theaters",
+   "Crunchyroll",
+   "Amazon Prime Video"
+  ],
+  "d": 1,
+  "x": "A four-episode CG series."
+ },
+ {
+  "id": "f375ef1e",
+  "q": "Which horror creator produced Resident Evil: Vendetta?",
+  "a": "Takashi Shimizu",
+  "w": [
+   "Hideo Nakata",
+   "Kiyoshi Kurosawa",
+   "Junji Ito"
+  ],
+  "d": 3,
+  "x": "The creator of Ju-On."
+ },
+ {
+  "id": "f22fc4a3",
+  "q": "What's Biohazard 4D-Executer?",
+  "a": "A CG short film for theme-park 4D theaters",
+  "w": [
+   "A cancelled game",
+   "A light-gun arcade game",
+   "A Netflix pilot"
+  ],
+  "d": 3,
+  "x": "The franchise's first CG film, from 2000."
+ }
+]

@@ -1,0 +1,172 @@
+{
+ "sweet-home": {
+  "sgdb": 12861,
+  "hero": null,
+  "logo": "61eaaf283fe86b62752354c8e003e6f1.png"
+ },
+ "re1": {
+  "sgdb": 33861,
+  "hero": "4738aad4137d4c3d49b67e8d4e2db4c5.jpg",
+  "logo": "c8758b517083196f05ac29810b924aca.png"
+ },
+ "re2": {
+  "sgdb": 25577,
+  "hero": "335539659442f5bc793956f825e7d0e4.jpg",
+  "logo": "dc0c398086fee58f9d64e1e47aa4e586.png"
+ },
+ "re3": {
+  "sgdb": 37599,
+  "hero": "b856243e684b903de6085dc70830792a.jpg",
+  "logo": "cee8d6b7ce52554fd70354e37bbf44a2.png"
+ },
+ "cv": {
+  "sgdb": 34117,
+  "hero": "f02006593dc3fc8fa233c2894ed2bea6.jpg",
+  "logo": "0b29c66264a22263eb49a723b4f0aa8e.png"
+ },
+ "remake": {
+  "sgdb": 4793,
+  "hero": "309fee4e541e51de2e41f21bebb342aa.jpg",
+  "logo": "2c19c8daab0288cfce5172b551ff6d00.png"
+ },
+ "survivor": {
+  "sgdb": 34962,
+  "hero": "f00e84df4566ae8d44aa1927f7ab6092.png",
+  "logo": "dcc8a9fd507393fbe719661712d9ad64.png"
+ },
+ "survivor2": {
+  "sgdb": 34929,
+  "hero": "a8c00a5b219defb6893e1811e4d383d6.png",
+  "logo": "cc8e477e2930e6c7676fcc685ec2b32a.png"
+ },
+ "gaiden": {
+  "sgdb": 37258,
+  "hero": "49ca8cd78922e613903a3a686a1e434d.png",
+  "logo": "b51869faee0c2357dc5c2c34e4229a80.png"
+ },
+ "re0": {
+  "sgdb": 6157,
+  "hero": "f1678636cab6fa77c76a9264ea9963a7.png",
+  "logo": "087408522c31eeb1f982bc0eaf81d35f.png"
+ },
+ "deadaim": {
+  "sgdb": 36676,
+  "hero": "85736fd3f78e6b884e0cfec1ee6abc77.jpg",
+  "logo": "f65c00c041bab77ab44874be15c53276.png"
+ },
+ "outbreak": {
+  "sgdb": 37117,
+  "hero": "efa8fabeb90e3b9a6448d1ca7a226002.png",
+  "logo": "a81b8d7fe836ce0099f35285c4960522.png"
+ },
+ "outbreak2": {
+  "sgdb": 35697,
+  "hero": "f30d740c8f07ca75893e1cbb07694f3a.jpg",
+  "logo": "e4a04634d822cca01bad557161d155d6.png"
+ },
+ "re4": {
+  "sgdb": 3168,
+  "hero": "e2ccf95a7f2e1878fcafc8376649b6e8.png",
+  "logo": "5b658d2a925565f0755e035597f8d22f.png"
+ },
+ "uc": {
+  "sgdb": 5255985,
+  "hero": "646d0c3b65c122f9dd931cb9f94abcdc.png",
+  "logo": "fe70cd58c246614fa28eafc8570f1d81.png"
+ },
+ "re5": {
+  "sgdb": 2177,
+  "hero": "67adf2b28a9bca8c22616cadac7b6b84.jpg",
+  "logo": "e7f9dc40dc939802b9d479fe0a008a55.png"
+ },
+ "darkside": {
+  "sgdb": 5253669,
+  "hero": "854af0d8fb475b122bf0fb768f996edb.jpg",
+  "logo": "04fcd5a359ce68ac71ffa5c990a99c46.png"
+ },
+ "merc3d": {
+  "sgdb": 5246691,
+  "hero": "f77fbaf5f9a4af172096674207fad036.png",
+  "logo": "45c04c3ce3edf82e8849d8b1f77debc4.png"
+ },
+ "rev1": {
+  "sgdb": 2310,
+  "hero": "496e05e1aea0a9c4655800e8a7b9ea28.png",
+  "logo": "c01bb5a306ff305fccf4e814d8f927d3.png"
+ },
+ "orc": {
+  "sgdb": 1957,
+  "hero": "543bec10c8325987595fcdc492a525f4.jpg",
+  "logo": "ca3549cd21c1540a6014e7e534273fca.png"
+ },
+ "re6": {
+  "sgdb": 2278,
+  "hero": "d583a4f8625315510cecc55fada3bfad.jpg",
+  "logo": "05e97c207235d63ceb1db43c60db7bbb.png"
+ },
+ "rev2": {
+  "sgdb": 4098,
+  "hero": "afd7d9539dec459c83837b2ce1b43526.png",
+  "logo": "5dd9db5e033da9c6fb5ba83c7a7ebea9.png"
+ },
+ "umbrellacorps": {
+  "sgdb": 8578,
+  "hero": "82d6d16e08359f7efcaabde5c946c10e.jpg",
+  "logo": "7f5fc754c7af0a6370c9bf91314e79f4.png"
+ },
+ "re7": {
+  "sgdb": 9774,
+  "hero": "b54610023aec2ff8ce90f49fd969249b.jpg",
+  "logo": "bd4a6d0563e0604510989eb8f9ff71f5.png"
+ },
+ "re2r": {
+  "sgdb": 29143,
+  "hero": "87ec2f451208df97228105657edb717f.jpg",
+  "logo": "efc9ea3e0c2ed2c2481fe1252019266e.png"
+ },
+ "re3r": {
+  "sgdb": 5253703,
+  "hero": "203cb085a5c2c3faf8e4f60131817256.jpg",
+  "logo": "a330f9fecc388ce67f87b09855480ca3.png"
+ },
+ "resistance": {
+  "sgdb": 5258232,
+  "hero": "2e976ab88a42d723d9f2ee6027b707f5.jpg",
+  "logo": "e812db5b20abdd5f72ffdfa115f6401a.png"
+ },
+ "village": {
+  "sgdb": 5262085,
+  "hero": "51ecc089df689b00103ac7e39cad3d09.jpg",
+  "logo": "764a77c4da05adc202532e95728cd221.png"
+ },
+ "reverse": {
+  "sgdb": 5275751,
+  "hero": "8d34dd2cce45ef1b962a93037ab1698c.jpg",
+  "logo": "e996baa3ea3551a5a981b7f0e13d5374.png"
+ },
+ "re4r": {
+  "sgdb": 5332120,
+  "hero": "5ccb9d0e9173e00230298318ed6ae164.png",
+  "logo": "047fa8363682f54fa65b443edd7cf07d.png"
+ },
+ "requiem": {
+  "sgdb": 5491566,
+  "hero": "535d1ec83aa5a4aa7c2bfe6b407e2ad5.jpg",
+  "logo": "091ed340e79b1463eae8d2acf5215757.png"
+ },
+ "re7dlc": {
+  "sgdb": 9774,
+  "hero": "5839ddf15d7eafa3befa98544d2c1e9d.png",
+  "logo": null
+ },
+ "shadowsofrose": {
+  "sgdb": 5262085,
+  "hero": "51ecc089df689b00103ac7e39cad3d09.jpg",
+  "logo": null
+ },
+ "separateways": {
+  "sgdb": 5332120,
+  "hero": "46fedbe0b075398f1e3fc2ee10dd4698.jpg",
+  "logo": null
+ }
+}

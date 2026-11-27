@@ -1,0 +1,390 @@
+[
+ {
+  "id": "progenitor",
+  "k": "1966",
+  "when": "1966",
+  "era": "origins",
+  "t": "The flower in the caves",
+  "d": "Oswell Spencer, James Marcus and Edward Ashford follow a legend to the Ndipaya kingdom in West Africa. Under the ruins grows the Stairway to the Sun, a flower that carries the Progenitor virus. Everything that follows grows from this one find.",
+  "src": [
+   "re5"
+  ]
+ },
+ {
+  "id": "arklay",
+  "k": "1967",
+  "when": "1967",
+  "era": "origins",
+  "t": "The Arklay mansion",
+  "d": "Spencer has the architect George Trevor build a mansion in the Arklay Mountains, full of traps and hidden passages, with a laboratory underneath. When it is finished, Trevor's wife and daughter Lisa are taken for experiments, and Trevor himself never leaves the house.",
+  "src": [
+   "remake"
+  ]
+ },
+ {
+  "id": "umbrella",
+  "k": "1968",
+  "when": "1968",
+  "era": "origins",
+  "t": "Umbrella is founded",
+  "d": "Spencer, Marcus and Ashford found Umbrella: a pharmaceutical company on the surface, a bioweapons program underneath. Edward Ashford dies the same year, and his family's influence starts to slip.",
+  "src": [
+   "re0",
+   "uc"
+  ]
+ },
+ {
+  "id": "tvirus",
+  "k": "1978",
+  "when": "1978",
+  "era": "origins",
+  "t": "The t-Virus",
+  "d": "At Umbrella's training facility, James Marcus splices the Progenitor virus with leech DNA. The result is the Tyrant virus, the t-Virus, and the foundation of Umbrella's B.O.W. research.",
+  "src": [
+   "re0"
+  ]
+ },
+ {
+  "id": "alexia",
+  "k": "1983",
+  "when": "1983",
+  "era": "origins",
+  "t": "Alexia goes to sleep",
+  "d": "Alexia Ashford, a child prodigy, perfects the t-Veronica virus and puts herself into cryogenic sleep for fifteen years so her body can adapt to it. Her twin brother Alfred guards her secret alone.",
+  "src": [
+   "cv"
+  ]
+ },
+ {
+  "id": "marcus",
+  "k": "1988",
+  "when": "1988",
+  "era": "origins",
+  "t": "The death of James Marcus",
+  "d": "Spencer orders Marcus killed to take control of his research. Two of Marcus's own students, Albert Wesker and William Birkin, carry it out. His leeches carry on without him.",
+  "src": [
+   "re0"
+  ]
+ },
+ {
+  "id": "ecliptic",
+  "k": "1998-07-23",
+  "when": "July 23, 1998",
+  "era": "raccoon",
+  "t": "The Ecliptic Express",
+  "d": "S.T.A.R.S. Bravo Team crashes in the Arklay forest. Rookie medic Rebecca Chambers finds a stalled train full of the infected, and teams up with Billy Coen, a convicted Marine she was sent to arrest.",
+  "src": [
+   "re0",
+   "uc"
+  ]
+ },
+ {
+  "id": "mansion",
+  "k": "1998-07-24",
+  "when": "July 24, 1998",
+  "era": "raccoon",
+  "t": "The Mansion Incident",
+  "d": "Alpha Team goes looking for Bravo and is chased into the Spencer mansion. Chris, Jill, Barry and Rebecca find the lab underneath, and learn their own captain led them there.",
+  "src": [
+   "re1",
+   "remake",
+   "uc"
+  ]
+ },
+ {
+  "id": "birkin",
+  "k": "1998-09-01",
+  "when": "September 1998",
+  "era": "raccoon",
+  "t": "Birkin's last sample",
+  "d": "An Umbrella special-forces team ambushes William Birkin in his lab under Raccoon City to take the G-Virus. Dying, he injects himself. In the fight, t-Virus samples shatter in the sewers, and the rats carry them into the city.",
+  "src": [
+   "re2",
+   "re2r",
+   "darkside"
+  ]
+ },
+ {
+  "id": "outbreak",
+  "k": "1998-09-24",
+  "when": "Late September 1998",
+  "era": "raccoon",
+  "t": "Eight civilians",
+  "d": "A cop, a waitress, a doctor, a subway worker and others are trapped in J's Bar as the city turns. Among them is Alyssa Ashcroft, a journalist chasing the Umbrella story.",
+  "src": [
+   "outbreak",
+   "outbreak2"
+  ]
+ },
+ {
+  "id": "nemesis",
+  "k": "1998-09-28",
+  "when": "September 28, 1998",
+  "era": "raccoon",
+  "t": "Jill's last escape",
+  "d": "Jill Valentine fights her way out of her apartment into a city that's already lost. Umbrella releases a pursuit Tyrant, Nemesis, to hunt the surviving S.T.A.R.S. members. She meets Carlos Oliveira, a mercenary from Umbrella's own rescue team.",
+  "src": [
+   "re3",
+   "re3r"
+  ]
+ },
+ {
+  "id": "rpd",
+  "k": "1998-09-29",
+  "when": "September 29, 1998",
+  "era": "raccoon",
+  "t": "A rookie's first day",
+  "d": "Leon Kennedy reports for his first shift at the R.P.D. and Claire Redfield arrives looking for her brother. A crash splits them up on the way in. They cross paths again in the police station and the labs below, along with Ada Wong and Birkin's daughter Sherry.",
+  "src": [
+   "re2",
+   "re2r",
+   "darkside"
+  ]
+ },
+ {
+  "id": "sterilize",
+  "k": "1998-10-01",
+  "when": "October 1, 1998",
+  "era": "raccoon",
+  "t": "Raccoon City is erased",
+  "d": "At dawn the U.S. government launches a missile at Raccoon City to contain the outbreak. The city, and almost everyone still in it, is gone.",
+  "src": [
+   "re3",
+   "re3r"
+  ]
+ },
+ {
+  "id": "rockfort",
+  "k": "1998-12-27",
+  "when": "December 1998",
+  "era": "raccoon",
+  "t": "Rockfort Island",
+  "d": "Claire is caught raiding an Umbrella facility in Paris and shipped to a prison island run by Alfred Ashford. With fellow inmate Steve Burnside she follows the Ashfords' trail to Antarctica, and Chris comes after her.",
+  "src": [
+   "cv",
+   "darkside"
+  ]
+ },
+ {
+  "id": "javier",
+  "k": "2002",
+  "when": "2002",
+  "era": "after",
+  "t": "Operation Javier",
+  "d": "Leon and his new partner Jack Krauser fly into South America to arrest drug lord Javier Hidalgo, who has been buying B.O.W.s and keeping a terrible secret about his daughter.",
+  "src": [
+   "darkside"
+  ]
+ },
+ {
+  "id": "umbrella-end",
+  "k": "2003-02",
+  "when": "February 2003",
+  "era": "after",
+  "t": "Umbrella's end",
+  "d": "Chris and Jill lead a raid on Umbrella's last stronghold in the Caucasus mountains of Russia. With the evidence it yields, Umbrella's business license is suspended, and the company collapses.",
+  "src": [
+   "uc"
+  ]
+ },
+ {
+  "id": "terragrigia",
+  "k": "2004",
+  "when": "2004",
+  "era": "after",
+  "t": "The Terragrigia Panic",
+  "d": "A bioterrorist group called Veltro unleashes B.O.W.s in Terragrigia, a floating city on the Mediterranean. To stop the spread, the city is burned down by its own solar satellite.",
+  "src": [
+   "rev1"
+  ]
+ },
+ {
+  "id": "spain",
+  "k": "2004-10",
+  "when": "Autumn 2004",
+  "era": "after",
+  "t": "The President's daughter",
+  "d": "Six years after Raccoon City, Leon is now a government agent, sent to a village in rural Spain to find Ashley Graham. A cult called Los Iluminados has her, and its parasites, Las Plagas, have the villagers.",
+  "src": [
+   "re4",
+   "re4r"
+  ]
+ },
+ {
+  "id": "separate",
+  "k": "2004-10-02",
+  "when": "Autumn 2004",
+  "era": "after",
+  "t": "Ada's assignment",
+  "d": "Running in the background of Leon's mission, Ada Wong is working for Wesker to bring back a Plaga sample, and keeps quietly saving Leon's life.",
+  "src": [
+   "separateways",
+   "re4"
+  ]
+ },
+ {
+  "id": "zenobia",
+  "k": "2005-03",
+  "when": "2005",
+  "era": "after",
+  "t": "The Queen Zenobia",
+  "d": "Jill and her new partner Parker search a derelict cruise liner in the Mediterranean for a missing Chris. Veltro seems to be back, and the T-Abyss virus is aboard.",
+  "src": [
+   "rev1"
+  ]
+ },
+ {
+  "id": "harvardville",
+  "k": "2005-11",
+  "when": "2005",
+  "era": "after",
+  "t": "Harvardville Airport",
+  "d": "An infected passenger walks into a busy U.S. airport. Claire is in the terminal and Leon is sent in. The trail leads to WilPharma, a drug company, and to the G-Virus.",
+  "src": [
+   "degeneration"
+  ]
+ },
+ {
+  "id": "whitehouse",
+  "k": "2006-06",
+  "when": "2006",
+  "era": "after",
+  "t": "Infinite Darkness",
+  "d": "Lights go out at the White House and the infected appear in its halls. Leon is pulled into a conspiracy that goes back to a U.S. operation in the war-torn country of Penamstan.",
+  "src": [
+   "infinitedarkness"
+  ]
+ },
+ {
+  "id": "spencer",
+  "k": "2006-08",
+  "when": "2006",
+  "era": "after",
+  "t": "Spencer's estate",
+  "d": "Acting on a tip, Chris and Jill find a dying Spencer in his European estate, and Wesker already standing over him. In the fight that follows, Jill and Wesker go out of a window over a cliff. She is declared dead.",
+  "src": [
+   "re5"
+  ]
+ },
+ {
+  "id": "kijuju",
+  "k": "2009-03",
+  "when": "March 2009",
+  "era": "bsaa",
+  "t": "Kijuju",
+  "d": "The BSAA sends Chris to Africa to stop a bioweapons deal. With his partner Sheva Alomar he goes after Tricell, Uroboros, and the man who has been behind it all along.",
+  "src": [
+   "re5"
+  ]
+ },
+ {
+  "id": "slav",
+  "k": "2011-03",
+  "when": "2011",
+  "era": "bsaa",
+  "t": "The Eastern Slav Republic",
+  "d": "Leon goes into a civil war in Eastern Europe, against orders, after rumors of B.O.W.s on the battlefield. Both sides are using Plagas, and one of the rebels becomes an unlikely friend.",
+  "src": [
+   "damnation"
+  ]
+ },
+ {
+  "id": "sushestvovanie",
+  "k": "2011-06",
+  "when": "2011",
+  "era": "bsaa",
+  "t": "The island prison",
+  "d": "Claire and Moira Burton are taken during a TerraSave party and wake up in a prison on a remote island. Six months later Barry comes looking for his daughter, and finds a girl named Natalia.",
+  "src": [
+   "rev2"
+  ]
+ },
+ {
+  "id": "tall-oaks",
+  "k": "2012-12",
+  "when": "2012 to 2013",
+  "era": "bsaa",
+  "t": "Tall Oaks, Lanshiang, Edonia",
+  "d": "A C-Virus attack strikes during the U.S. President's speech in Tall Oaks and spreads to China and Eastern Europe. Leon, Chris, Ada and a mercenary named Jake Muller each follow it to the same source.",
+  "src": [
+   "re6"
+  ]
+ },
+ {
+  "id": "vendetta",
+  "k": "2014",
+  "when": "2014",
+  "era": "bsaa",
+  "t": "Vendetta",
+  "d": "Chris tracks Glenn Arias, an arms dealer turned bioterrorist, from Mexico to New York. Rebecca, now a researcher, has a cure in progress, and Leon is talked into one more fight.",
+  "src": [
+   "vendetta"
+  ]
+ },
+ {
+  "id": "alcatraz",
+  "k": "2015",
+  "when": "2015",
+  "era": "bsaa",
+  "t": "Death Island",
+  "d": "Infections spread around San Francisco and lead back to Alcatraz. Leon, Chris, Jill, Claire and Rebecca end up on the same island for the first time.",
+  "src": [
+   "deathisland"
+  ]
+ },
+ {
+  "id": "dulvey",
+  "k": "2017-07",
+  "when": "July 2017",
+  "era": "winters",
+  "t": "The Baker house",
+  "d": "Ethan Winters gets a message from his wife Mia, missing for three years, and drives to a plantation in Dulvey, Louisiana. The Baker family welcomes him to the family.",
+  "src": [
+   "re7"
+  ]
+ },
+ {
+  "id": "not-a-hero",
+  "k": "2017-08",
+  "when": "2017",
+  "era": "winters",
+  "t": "Not a Hero, End of Zoe",
+  "d": "Chris, now with a reformed Umbrella, goes into the mines under the Baker estate after Lucas. Elsewhere in the swamp, Zoe's uncle Joe goes after the people who hurt his family.",
+  "src": [
+   "re7dlc"
+  ]
+ },
+ {
+  "id": "village",
+  "k": "2021-02",
+  "when": "February 2021",
+  "era": "winters",
+  "t": "The village",
+  "d": "A few years after Louisiana, Ethan's new life in Europe is torn apart, his baby daughter Rose is taken, and he wakes in a snowbound village ruled by Mother Miranda and her four lords.",
+  "src": [
+   "village"
+  ]
+ },
+ {
+  "id": "rose",
+  "k": "2037",
+  "when": "2037",
+  "era": "future",
+  "t": "Shadows of Rose",
+  "d": "Rose Winters, now sixteen, wants to be rid of the powers she was born with. She goes into the memories of the Megamycete looking for a cure, and finds a voice guiding her.",
+  "src": [
+   "shadowsofrose"
+  ]
+ },
+ {
+  "id": "requiem",
+  "k": "2026",
+  "when": "The present",
+  "era": "now",
+  "t": "Requiem",
+  "d": "Grace Ashcroft, an FBI analyst and Alyssa Ashcroft's daughter, investigates a string of mysterious deaths. The trail leads her toward the ruins of Raccoon City.",
+  "src": [
+   "requiem"
+  ]
+ }
+]
