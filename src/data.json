@@ -5,6 +5,7 @@
   "tier": "side",
   "tag": "Ancestor",
   "title": "Sweet Home",
+  "logline": "A film crew enters an abandoned mansion to restore its frescoes and finds the doors locked behind them.",
   "date": "1989-12-15",
   "plat": "Famicom",
   "hrs": 5,
@@ -31,6 +32,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil",
+  "logline": "S.T.A.R.S. takes shelter in the Spencer mansion after a search in the Arklay woods goes wrong.",
   "date": "1996-03-22",
   "plat": "PlayStation",
   "hrs": 6,
@@ -40,6 +42,10 @@
    "Native PC · GOG / Steam"
   ],
   "how": "GOG (2024) or Steam (2026). Most mod guides assume the GOG build; on Steam, the one-click Steam HD tool below does the setup for you. For the Seamless HD Project, install the Japanese language build that GOG ships alongside the English one. Console purists can run the PS1 Director's Cut in DuckStation instead.",
+  "setup": {
+   "GOG": "Use the Japanese install for Seamless HD. Set up Classic REbirth before adding a visual pack.",
+   "Steam": "Use Steam HD Classic REbirth and Steam Integration for the Steam release."
+  },
   "mods": [
    {
     "n": "Classic REbirth",
@@ -100,6 +106,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil 2",
+  "logline": "A rookie cop and a woman looking for her brother arrive in Raccoon City on the same night.",
   "date": "1998-01-21",
   "plat": "PlayStation",
   "hrs": 7,
@@ -108,7 +115,10 @@
    "native",
    "Native PC · GOG / Steam"
   ],
-  "how": "GOG or Steam. On GOG, install the conversion patch, then Classic REbirth, then the visual mods. On Steam, use the one-click Steam HD tool. For the full story, play Leon A then Claire B (or Claire A then Leon B).",
+  "setup": {
+   "GOG": "Start with the Japanese GOG build. Install the SourceNext conversion patch, then Classic REbirth. Once the game runs, add any HD mods, followed by audio mods.",
+   "Steam": "Use Steam HD Classic REbirth and Steam Integration in place of the GOG patch chain."
+  },
   "mods": [
    {
     "n": "SourceNext 1.1.0 conversion patch",
@@ -161,7 +171,7 @@
     "ver": "1.4.2"
    }
   ],
-  "note": "Install order the community recommends: GOG (Japanese build) → conversion patch → Classic REbirth → HD mods → audio mods.",
+  "note": "Leon and Claire reach a police station full of statues and strange keys. Their campaigns cross paths, and choices in the first can carry over into the second.",
   "trivia": [
    "Capcom scrapped an earlier version, now called 'Resident Evil 1.5', when it was reportedly 60–80% done and restarted almost from scratch.",
    "Directed by Hideki Kamiya, who later created Devil May Cry and Bayonetta.",
@@ -169,7 +179,7 @@
    "The bonus mode 'The To-fu Survivor' lets you play as a block of tofu armed with a knife."
   ],
   "tips": [
-   "Play scenario A, then the other character's scenario B. Some choices in A change what's left for B.",
+   "Play Leon A then Claire B, or Claire A then Leon B. Some choices in A change what's left for B.",
    "In scenario A, a locker holds either the submachine gun or a side pack (extra slots). What you take is missing in scenario B.",
    "Inventory fills up fast. Keep a slot or two free for key items and stash the rest in item boxes."
   ]
@@ -179,6 +189,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil 3: Nemesis",
+  "logline": "Jill Valentine tries to get out of Raccoon City while Nemesis tracks her down.",
   "date": "1999-09-22",
   "plat": "PlayStation",
   "hrs": 6,
@@ -188,6 +199,10 @@
    "Native PC · GOG / Steam"
   ],
   "how": "GOG or Steam. Patch it the same way as RE2. For a bigger visual overhaul, the new 3DD remaster mod is the one to watch.",
+  "setup": {
+   "GOG": "Install the SourceNext conversion first, then Classic REbirth. Add a visual overhaul after checking compatibility.",
+   "Steam": "Use Steam HD Classic REbirth and Steam Integration in place of the GOG patch chain. Resident Evil 3DD also supports Steam."
+  },
   "mods": [
    {
     "n": "SourceNext 1.1.0 conversion patch",
@@ -284,6 +299,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil Survivor",
+  "logline": "A man wakes up on an Umbrella island with a gun and no memory of his own name.",
   "date": "2000-01-27",
   "plat": "PlayStation",
   "hrs": 2,
@@ -295,9 +311,10 @@
   "how": "DuckStation.",
   "note": "First-person, no light gun, an amnesiac hero on Sheena Island, and a framerate that should be studied.",
   "trivia": [
-   "Released in Japan as 'Biohazard Gun Survivor'; the light gun is supported there and in Europe.",
-   "The North American release dropped light-gun support entirely.",
-   "It was the series' first first-person game, years before RE7."
+   "It was the first released Resident Evil with a first-person view.",
+   "The Japanese and European releases support a light gun. The North American release disabled that feature.",
+   "Ark Thompson is the playable character. The game gives him no memory of his own name at the start.",
+   "Sheena Island is a company town run by Umbrella, one of the series’ earliest settings outside the Raccoon City area."
   ],
   "tips": [
    "It's short, about two hours. Branching routes mean a second run shows you new rooms."
@@ -308,6 +325,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil – Code: Veronica",
+  "logline": "Umbrella takes Claire Redfield to Rockfort Island. Then the island comes under attack.",
   "date": "2000-02-03",
   "plat": "Dreamcast",
   "hrs": 13,
@@ -361,14 +379,17 @@
   "tier": "hate",
   "tag": "Short",
   "title": "Biohazard 4D-Executer",
+  "logline": "An Umbrella squad enters Raccoon City to recover a scientist and her research.",
   "date": "2000-10-01",
   "plat": "Japanese 4D theaters",
   "mins": 20,
   "wiki": "Biohazard 4D-Executer",
   "note": "A 20-minute CG ride film made for Japanese theme-park theaters. Not canon, and hard to find legitimately.",
   "trivia": [
-   "The franchise's first CG film, made for Japanese '4D' theme-park theaters with moving seats and effects.",
-   "It runs roughly 20 minutes and never had an official home release in the West."
+   "Kōichi Ōhata directed the short, one of the first all-CG projects in the franchise.",
+   "The exhibition synchronized moving seats and effects in the theater with the film.",
+   "An Umbrella recovery team carries the story, with its own cast of soldiers and a scientist named Cameron.",
+   "The surviving exhibition material includes a shorter cut identified on screen as thirteen minutes and eleven seconds."
   ]
  },
  {
@@ -376,6 +397,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil Survivor 2 – Code: Veronica",
+  "logline": "Claire and Steve try to escape Rockfort Island in an arcade retelling of Code: Veronica.",
   "date": "2001-10-25",
   "plat": "PS2 / Arcade",
   "hrs": 1,
@@ -387,9 +409,10 @@
   "how": "PCSX2.",
   "note": "A timed arcade shooter remixing Code: Veronica maps, with a Nemesis who spawns when the clock runs out. Never released in North America.",
   "trivia": [
-   "Co-developed with Namco and released in Japanese arcades with a gun cabinet before its PS2 port.",
-   "If you dawdle, a timer runs out and Nemesis comes after you.",
-   "It retells Code: Veronica as a dream, so nothing in it is canon."
+   "Capcom developed the arcade game with Namco before it reached the PlayStation 2.",
+   "The cabinet’s original release was called Gun Survivor 2 Biohazard Code: Veronica.",
+   "Claire and Steve can both be controlled, including by two people in the arcade version.",
+   "The PS2 release adds a Dungeon mode built around separate trials."
   ],
   "tips": [
    "Keep moving: if the timer runs out, Nemesis shows up and won't stop.",
@@ -401,6 +424,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil Gaiden",
+  "logline": "Barry Burton boards a cruise ship to find Leon, who went quiet while investigating a bioweapon.",
   "date": "2001-12-14",
   "plat": "Game Boy Color",
   "hrs": 4,
@@ -424,9 +448,11 @@
    }
   ],
   "trivia": [
-   "Developed by the British studio M4 for the Game Boy Color.",
-   "An earlier attempt to squeeze RE1 itself onto the Game Boy Color was cancelled; footage of it leaked years later.",
-   "Leon and Barry team up on a cruise ship, the Starlight. It's non-canon."
+   "British developer M4 made it for the Game Boy Color.",
+   "Capcom’s earlier Game Boy Color adaptation of the first Resident Evil was a separate, cancelled project.",
+   "Barry calls back to an anti-Umbrella organization from the passenger ship Starlight.",
+   "Close encounters switch to a first-person aiming screen built around a timed sweep across the target.",
+   "The U.S. release came in 2002, after the European release in 2001."
   ],
   "tips": [
    "Combat switches to a first-person meter. Fire when the marker crosses the center for the best damage.",
@@ -438,15 +464,17 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil",
+  "logline": "Alice wakes up with no memory above an Umbrella lab that has sealed itself shut.",
   "date": "2002-03-15",
   "plat": "Theatrical",
   "mins": 100,
   "wiki": "Resident Evil (2002 film)",
   "note": "Paul W.S. Anderson's original: Alice, the Hive, the Red Queen, the laser hallway.",
   "trivia": [
-   "George A. Romero wrote a script for it, which was rejected before Paul W.S. Anderson took over.",
-   "Shot largely in Berlin. The score is by Marco Beltrami with Marilyn Manson.",
-   "Alice was created for the film; she doesn't come from any game."
+   "George A. Romero wrote an earlier script that was passed over before Paul W.S. Anderson took over.",
+   "Most of the film was shot in Germany, with some filming in England.",
+   "Marco Beltrami worked on the score with Marilyn Manson.",
+   "Michelle Rodriguez plays Rain Ocampo, one of the original film characters who would return in a different form in Retribution."
   ]
  },
  {
@@ -455,6 +483,7 @@
   "tier": "core",
   "tag": "Remake",
   "title": "Resident Evil",
+  "logline": "Chris and Jill take different routes through the rebuilt Spencer mansion.",
   "date": "2002-03-22",
   "plat": "GameCube",
   "hrs": 10,
@@ -510,6 +539,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil 0",
+  "logline": "Rebecca Chambers and escaped prisoner Billy Coen are trapped aboard a train full of the dead.",
   "date": "2002-11-12",
   "plat": "GameCube",
   "hrs": 10,
@@ -541,8 +571,9 @@
   "note": "Rebecca and Billy, the night before the mansion. No item boxes: you drop items on the floor.",
   "trivia": [
    "Development began on the Nintendo 64 before moving to the GameCube.",
-   "It has no item boxes. You drop items on the floor wherever you like, and they show on the map.",
-   "You control Rebecca and Billy together and can switch between them at any time."
+   "The two characters can exist in separate rooms, which lets the level design follow what each one is doing at the same time.",
+   "The HD release added Wesker Mode. His model takes Billy’s place, complete with abilities the regular story never gives him.",
+   "The prototype premiered publicly on Nintendo 64 hardware in 2000. The finished game shipped two years later on GameCube."
   ],
   "tips": [
    "No item boxes: pick one room near the center of the map as your stash and drop spare items there.",
@@ -555,6 +586,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil: Dead Aim",
+  "logline": "Agents Bruce McGivern and Fong Ling board an ocean liner carrying stolen Umbrella research.",
   "date": "2003-02-13",
   "plat": "PlayStation 2",
   "hrs": 5,
@@ -566,8 +598,10 @@
   "how": "PCSX2.",
   "note": "The least bad Gun Survivor: third-person movement, first-person aiming, a cruise ship full of zombies.",
   "trivia": [
-   "In Japan it's 'Gun Survivor 4'. Gun Survivor 3 was Dino Stalker, a Dino Crisis spin-off.",
-   "You move in third person and switch to first person when you aim."
+   "In Japan it was Gun Survivor 4. The third game in that line was Dino Stalker, a Dino Crisis spin-off.",
+   "The gun was optional on PlayStation 2. The game also supported a standard DualShock controller.",
+   "It was developed by Cavia, the Tokyo studio that went on to make Drakengard and Nier.",
+   "The Japanese title was Gun Survivor 4 Biohazard: Heroes Never Die."
   ],
   "tips": [
    "You can't move while aiming in first person. Line up shots before enemies close in.",
@@ -579,6 +613,7 @@
   "cat": "game",
   "tier": "side",
   "title": "Resident Evil Outbreak",
+  "logline": "Eight people across Raccoon City improvise their way through the first nights of the outbreak.",
   "date": "2003-12-11",
   "plat": "PlayStation 2",
   "hrs": 6,
@@ -632,15 +667,17 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil: Apocalypse",
+  "logline": "Umbrella seals Raccoon City. Alice and a group of survivors race to reach the last way out.",
   "date": "2004-09-10",
   "plat": "Theatrical",
   "mins": 94,
   "wiki": "Resident Evil: Apocalypse",
   "note": "Raccoon City falls. Jill Valentine arrives looking exactly like her RE3 render, and Nemesis carries a rocket launcher.",
   "trivia": [
-   "Directed by Alexander Witt; Paul W.S. Anderson wrote and produced.",
-   "Sienna Guillory plays Jill Valentine, in costume straight out of RE3.",
-   "Nemesis is played by Matthew G. Taylor in a heavy practical suit."
+   "Alexander Witt directed the film, while Paul W.S. Anderson wrote and produced it.",
+   "Matthew G. Taylor played Nemesis in a practical costume rather than being replaced by a CG character for the entire film.",
+   "Toronto streets and its City Hall stood in for Raccoon City.",
+   "The movie uses a home-video recording as part of the aftermath, turning a camera the characters carry into disputed evidence against Umbrella."
   ]
  },
  {
@@ -648,6 +685,7 @@
   "cat": "game",
   "tier": "side",
   "title": "Resident Evil Outbreak: File #2",
+  "logline": "The Raccoon City survivors return for five more cases, from the zoo to the subway.",
   "date": "2004-09-09",
   "plat": "PlayStation 2",
   "hrs": 6,
@@ -671,8 +709,10 @@
    }
   ],
   "trivia": [
-   "The European release shipped without online play, which hurt the series there.",
-   "It's harder than File #1 and has more interconnected scenarios."
+   "The European release shipped without online play.",
+   "Several rooms and locations change their layout or available doors with the difficulty or scenario.",
+   "The zoo scenario includes an infected elephant named Titan.",
+   "Players could load character-specific bonus costumes and alternate residents after earning points in the scenario results."
   ],
   "tips": [
    "The virus gauge is still running. Don't sightsee.",
@@ -684,6 +724,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil 4",
+  "logline": "Leon is sent to rural Spain to look for the missing daughter of the US president.",
   "date": "2005-01-11",
   "plat": "GameCube",
   "hrs": 16,
@@ -729,14 +770,17 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil: Extinction",
+  "logline": "A convoy crosses the Nevada desert after the outbreak spreads beyond Raccoon City.",
   "date": "2007-09-21",
   "plat": "Theatrical",
   "mins": 94,
   "wiki": "Resident Evil: Extinction",
   "note": "Mad Max with zombies. Claire Redfield shows up in a desert convoy.",
   "trivia": [
-   "Directed by Russell Mulcahy (Highlander). The desert scenes were shot in Mexico.",
-   "Ali Larter debuts as Claire Redfield."
+   "Russell Mulcahy, who directed Highlander, took over as director.",
+   "The production shot the desert material in Mexico, including the Las Vegas set.",
+   "The opening deliberately revisits the first film’s mansion as part of a testing program inside Umbrella.",
+   "The fourth film picks up the story of the Alice clones introduced here."
   ]
  },
  {
@@ -744,6 +788,7 @@
   "cat": "game",
   "tier": "side",
   "title": "Resident Evil: The Umbrella Chronicles",
+  "logline": "Several Umbrella incidents are retold on rails, from the mansion to the company’s last stronghold.",
   "date": "2007-11-13",
   "plat": "Wii",
   "hrs": 6,
@@ -767,8 +812,10 @@
    }
   ],
   "trivia": [
-   "A Wii on-rails shooter that retells RE0, RE1 and RE3 plus new chapters.",
-   "Its 'Umbrella's End' chapter shows the fall of Umbrella, which happens off-screen in the main games."
+   "The Japanese home release was also sold with a Wii Zapper package.",
+   "Wesker narrates the main chapters. His side missions show what he was doing while the other characters were elsewhere.",
+   "Several routes can be played with two people, even though movement follows a fixed rail.",
+   "The PS3 HD version came in a collection with The Darkside Chronicles and supports PlayStation Move."
   ],
   "tips": [
    "Shoot crates, lights and background objects for items and files.",
@@ -780,14 +827,17 @@
   "cat": "anim",
   "tier": "core",
   "title": "Resident Evil: Degeneration",
+  "logline": "Leon and Claire meet again when an infection tears through a crowded airport.",
   "date": "2008-10-18",
   "plat": "CG film",
   "mins": 97,
   "wiki": "Resident Evil: Degeneration",
   "note": "Leon and Claire at an airport outbreak, set between RE4 and RE5. Game-canon.",
   "trivia": [
-   "The first full-length CG Resident Evil film, made by Digital Frontier and directed by Makoto Kamiya.",
-   "It reunites Leon and Claire for the first time since RE2."
+   "Makoto Kamiya directed the film at Digital Frontier.",
+   "The airport and WilPharma sequences form two separate outbreaks in the same night.",
+   "A mobile adaptation was released separately and follows Leon’s side of the story.",
+   "Leon and Claire keep their professional roles from the games. He works for the government while she represents TerraSave."
   ]
  },
  {
@@ -795,6 +845,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil 5",
+  "logline": "Chris and Sheva track a bioweapons deal to Kijuju, where the locals turn on them.",
   "date": "2009-03-05",
   "plat": "PS3 / 360",
   "hrs": 11,
@@ -825,9 +876,10 @@
   ],
   "note": "Best with a co-op partner. Chris punches a boulder.",
   "trivia": [
-   "The first main entry built around two-player co-op.",
-   "It's set in Kijuju, a fictional region of Africa.",
-   "Chris punching a boulder is a meme that Capcom has referenced ever since."
+   "It was the first numbered Resident Evil built throughout around two-player co-op.",
+   "The Gold Edition includes Lost in Nightmares, which returns Chris and Jill to a mansion before the main campaign.",
+   "The Mercenaries includes an unlockable Wesker wearing his S.T.A.R.S. uniform.",
+   "Capcom later referred to Chris’s fight with a boulder in dialogue in Resident Evil Village."
   ],
   "tips": [
    "Inventory management happens in real time. Swap weapons before a fight, not during it.",
@@ -840,6 +892,7 @@
   "cat": "game",
   "tier": "side",
   "title": "Resident Evil: The Darkside Chronicles",
+  "logline": "Leon tells Krauser what happened in Raccoon City and on Rockfort Island during a mission in South America.",
   "date": "2009-11-17",
   "plat": "Wii",
   "hrs": 6,
@@ -851,8 +904,10 @@
   "how": "Dolphin with mouse-as-pointer, or the PS3 HD version in RPCS3.",
   "note": "On-rails retelling of RE2 and Code: Veronica, plus Operation Javier, a new Leon and Krauser mission.",
   "trivia": [
-   "A Wii on-rails shooter covering RE2 and Code: Veronica, plus a new Leon and Krauser mission, 'Operation Javier'.",
-   "The shaky camera is intentional: it's meant to feel like found footage."
+   "The camera shake was a deliberate attempt to make the rail-shooter feel like footage captured in the moment.",
+   "Claire can be paired with Steve in the Code: Veronica chapters, whereas she and Leon work together in the Raccoon City retelling.",
+   "In the Code: Veronica retelling, the handheld-camera viewpoint follows two survivors at a time through scenes framed around a single lead in the original.",
+   "The PS3 HD version was bundled with The Umbrella Chronicles and can be played with PlayStation Move."
   ],
   "tips": [
    "The camera sways on purpose. Aim with small corrections, not big sweeps.",
@@ -864,14 +919,17 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil: Afterlife",
+  "logline": "Alice follows a radio signal to a prison in Los Angeles, where the survivors are running out of time.",
   "date": "2010-09-10",
   "plat": "Theatrical",
   "mins": 97,
   "wiki": "Resident Evil: Afterlife",
   "note": "3D, slow motion, Wesker in sunglasses, and the Executioner from RE5.",
   "trivia": [
-   "The first film in the series shot in 3D, using the Fusion camera system built for Avatar.",
-   "It introduces the Executioner (Axeman) from RE5 and Wesker played by Shawn Roberts."
+   "It was the first film in the series shot in native 3D, using the Fusion camera system associated with Avatar.",
+   "Shawn Roberts takes over as Wesker after Jason O’Mara played him in Extinction.",
+   "The prison site uses the R. C. Harris Water Treatment Plant in Toronto as part of its architecture.",
+   "The film introduces Chris Redfield to the live-action continuity, played by Wentworth Miller."
   ]
  },
  {
@@ -879,6 +937,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil: The Mercenaries 3D",
+  "logline": "Fight for time and keep the combo going in arenas from Resident Evil 4 and 5.",
   "date": "2011-06-02",
   "plat": "Nintendo 3DS",
   "hrs": 5,
@@ -890,8 +949,10 @@
   "how": "Azahar (3DS emulator).",
   "note": "The Mercenaries bonus mode, sold as a full-price game. Famous for a save file you couldn't delete.",
   "trivia": [
-   "Infamous for its save system: you couldn't delete your save, so second-hand copies stayed full of someone else's progress.",
-   "It came with a demo of Revelations as a bonus."
+   "The save file could not be cleared from the normal menu, a problem for buyers of used copies.",
+   "A demo for Resident Evil Revelations was included on the cartridge.",
+   "Its characters and arenas draw primarily from Resident Evil 4 and 5.",
+   "The camera can shift between over-the-shoulder and first-person framing when aiming."
   ],
   "tips": [
    "Chain kills to keep your combo going, and grab time bonuses to extend the round."
@@ -902,6 +963,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil: Revelations",
+  "logline": "Jill searches an empty cruise ship for Chris after his team drops out of contact.",
   "date": "2012-01-26",
   "plat": "Nintendo 3DS",
   "hrs": 9,
@@ -932,9 +994,10 @@
    }
   ],
   "trivia": [
-   "Originally a Nintendo 3DS game, set between RE4 and RE5 aboard the cruise ship Queen Zenobia.",
-   "It's structured like a TV season: each episode opens with a 'Previously on…' recap.",
-   "Raid Mode, its arcade side mode, became a fan favorite in its own right."
+   "The original Nintendo 3DS version supported the optional Circle Pad Pro attachment.",
+   "Episodes use recaps and cliffhangers like a television season.",
+   "Some early North American box spines misspelled the title as Revelaitons.",
+   "The later console and PC release adds playable characters to Raid Mode, including Rachel and Hunk."
   ],
   "tips": [
    "Scan enemies and rooms with the Genesis scanner. Full enemy scans give you free herbs, and room scans find hidden items.",
@@ -946,6 +1009,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil: Operation Raccoon City",
+  "logline": "An Umbrella cleanup team enters Raccoon City to erase the company’s tracks.",
   "date": "2012-03-20",
   "plat": "PS3 / 360 / PC",
   "hrs": 6,
@@ -957,8 +1021,10 @@
   "how": "Released natively on PC, but no longer sold on Steam. Look for a retail or key copy, or play the console version.",
   "note": "A squad shooter as Umbrella's cleanup crew during RE2 and RE3. Non-canon, and yes, you can shoot Leon.",
   "trivia": [
-   "Developed by Slant Six Games in Canada, not by Capcom's internal teams.",
-   "It's a 'what if' story that can rewrite RE2 events, including a choice involving Leon."
+   "Capcom worked with the Canadian studio Slant Six Games.",
+   "The campaign follows Umbrella’s Security Service. The U.S. Special Ops team got its own downloadable campaign.",
+   "Nemesis mode was exclusive to Xbox 360.",
+   "Heroes Mode puts familiar series characters on opposing teams, separate from the campaign’s invented squad."
   ],
   "tips": [
    "Bleeding attracts zombies. Heal up or use it to pull them off your team.",
@@ -970,14 +1036,17 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil: Retribution",
+  "logline": "Alice wakes in an Umbrella facility that can recreate entire cities.",
   "date": "2012-09-14",
   "plat": "Theatrical",
   "mins": 96,
   "wiki": "Resident Evil: Retribution",
   "note": "Leon, Ada, Barry and Jill all appear. The plot doesn't hold together, and that's part of the fun.",
   "trivia": [
-   "Brings in game characters Leon (Johann Urb), Ada (Li Bingbing) and Barry (Kevin Durand).",
-   "Directed by Paul W.S. Anderson, again shot in 3D."
+   "Johann Urb, Li Bingbing and Kevin Durand were cast as Leon, Ada and Barry.",
+   "Returning performers play new versions of their earlier characters inside Umbrella’s simulations.",
+   "The opening runs a battle backward before replaying its events forward.",
+   "The electronic duo tomandandy scored this film after scoring Afterlife."
   ]
  },
  {
@@ -985,15 +1054,17 @@
   "cat": "anim",
   "tier": "core",
   "title": "Resident Evil: Damnation",
+  "logline": "Leon enters a civil war to investigate reports of bioweapons on the battlefield.",
   "date": "2012-09-25",
   "plat": "CG film",
   "mins": 100,
   "wiki": "Resident Evil: Damnation",
   "note": "Leon in an Eastern European civil war with Plaga-controlled Lickers. The best of the CG films.",
   "trivia": [
-   "Set in the fictional Eastern Slav Republic in the middle of a civil war.",
-   "Shows Plaga-controlled Lickers and Tyrants used as weapons.",
-   "Directed by Makoto Kamiya, who also directed Degeneration."
+   "Makoto Kamiya returned as director after Degeneration.",
+   "The film premiered in Japan in 3D.",
+   "Leon’s English voice is Matthew Mercer, who also voices him in Resident Evil 6.",
+   "The film closes with a connection to Resident Evil 6, placing its release just ahead of that game."
   ]
  },
  {
@@ -1001,6 +1072,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil 6",
+  "logline": "Four campaigns follow the same outbreak through Tall Oaks, Edonia and Lanshiang.",
   "date": "2012-10-02",
   "plat": "PS3 / 360",
   "hrs": 21,
@@ -1040,8 +1112,10 @@
   ],
   "note": "Four campaigns, an action movie's worth of QTEs, and surprisingly deep melee.",
   "trivia": [
-   "Four campaigns (Leon, Chris, Jake, Ada) with storylines that cross over.",
-   "Agent Hunt mode lets you drop into other players' campaigns as one of the monsters."
+   "Ada’s campaign initially had to be unlocked by finishing the other three. An update opened it from the start.",
+   "Agent Hunt lets players enter someone else’s campaign as an enemy creature.",
+   "A December 2012 update added the No Hope difficulty and adjustable camera framing.",
+   "The city of Lanshiang and the country of Edonia are both fictional."
   ],
   "tips": [
    "Quick shot (aim and fire together) auto-targets and staggers but costs stamina.",
@@ -1054,6 +1128,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil: Revelations 2",
+  "logline": "Claire and Moira wake in an island prison. Barry follows Moira’s distress call.",
   "date": "2015-02-24",
   "plat": "Multi",
   "hrs": 10,
@@ -1075,9 +1150,10 @@
    }
   ],
   "trivia": [
-   "Released in four weekly episodes in early 2015.",
-   "Barry Burton finally gets a starring role, alongside his daughter Moira.",
-   "Moira won't use guns, so her story is told through her flashlight and crowbar."
+   "The game first arrived in four weekly episodes, with a boxed release following the final episode.",
+   "Each main episode cuts between Claire and Moira’s escape and Barry and Natalia’s later visit to the same island.",
+   "The extra episode The Struggle follows Moira outside the main campaign’s playable scenes.",
+   "Raid Mode includes stages based on several games, rather than being limited to the island."
   ],
   "tips": [
    "Moira's flashlight blinds enemies and reveals hidden items. Swap to her when exploring.",
@@ -1090,6 +1166,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Umbrella Corps",
+  "logline": "Mercenaries fight over research samples in the ruins of old outbreak sites.",
   "date": "2016-06-21",
   "plat": "PS4 / PC",
   "hrs": 5,
@@ -1101,8 +1178,10 @@
   "how": "Steam.",
   "note": "A competitive 3v3 shooter with zombies as background props. Reviewed about as well as you'd expect.",
   "trivia": [
-   "A competitive online shooter. Reviews were harsh and the player base vanished quickly.",
-   "Your character wears a 'zombie jammer' that makes zombies ignore you until it's damaged."
+   "In Japan it kept the Biohazard brand in its title. The international release was simply Umbrella Corps.",
+   "It was built in Unity.",
+   "The Experiment is a separate single-player mode made up of short jobs.",
+   "Its maps revisit franchise locations such as the village from Resident Evil 4 and the Raccoon City police station."
   ],
   "tips": [
    "Protect your zombie jammer: once it breaks, every zombie on the map comes for you."
@@ -1113,14 +1192,17 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil: The Final Chapter",
+  "logline": "Alice returns to Raccoon City and the lab where the outbreak began.",
   "date": "2016-12-23",
   "plat": "Theatrical",
   "mins": 107,
   "wiki": "Resident Evil: The Final Chapter",
   "note": "Back to the Hive to end Alice's story. Very fast cutting.",
   "trivia": [
-   "Milla Jovovich's daughter, Ever Anderson, plays the Red Queen.",
-   "Shot in South Africa. It closes out Alice's six-film run."
+   "Ever Anderson, Milla Jovovich and Paul W.S. Anderson’s daughter, plays the Red Queen.",
+   "The production shot in South Africa.",
+   "The film’s U.S. release came in January 2017, after a December 2016 opening in Japan.",
+   "The Raccoon City of the final act combines a return to the Hive with a new above-ground ruin."
   ]
  },
  {
@@ -1128,6 +1210,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil 7: Biohazard",
+  "logline": "A message from his missing wife sends Ethan Winters to the Baker house in Louisiana.",
   "date": "2017-01-24",
   "plat": "Multi",
   "hrs": 9,
@@ -1157,9 +1240,10 @@
   ],
   "note": "First-person reboot in the Baker house. Play it in VR if you dare.",
   "trivia": [
-   "The first main entry in first person, and the first game on Capcom's RE Engine.",
-   "Fully playable in PlayStation VR from launch.",
-   "A 2015 VR tech demo called 'Kitchen' and the 2016 teaser 'Beginning Hour' were early looks at the game."
+   "It was the first numbered entry built in Capcom’s RE Engine.",
+   "The PlayStation 4 campaign was fully playable in PS VR at launch.",
+   "Kitchen preceded the game as a VR tech demo and Beginning Hour became its standalone teaser.",
+   "The Japanese release reverses the placement of the franchise names. It is Biohazard 7 Resident Evil there."
   ],
   "tips": [
    "Block with the guard button; it cuts damage a lot.",
@@ -1174,6 +1258,7 @@
   "tier": "core",
   "tag": "DLC",
   "title": "RE7: Not a Hero + End of Zoe",
+  "logline": "Chris hunts Lucas beneath the estate, while Joe Baker searches the bayou for Zoe.",
   "date": "2017-12-12",
   "plat": "Multi",
   "hrs": 3,
@@ -1185,8 +1270,10 @@
   "how": "Included in the Gold Edition.",
   "note": "Chris cleans up after Ethan, and Joe Baker punches swamp monsters.",
   "trivia": [
-   "Not a Hero was free for everyone; Capcom delayed it to rework it.",
-   "In End of Zoe, Joe Baker fights swamp monsters mostly with his fists."
+   "Not a Hero became a free download after Capcom delayed it to revise the episode.",
+   "The Gold Edition bundles both episodes with the main game and the Banned Footage packs.",
+   "The two stories put their leads on opposite sides of the estate. Chris goes into the mines, while Joe spends most of his story out in the swamp.",
+   "Both episodes became available on the same day in December 2017."
   ],
   "tips": [
    "Play Not a Hero first, then End of Zoe.",
@@ -1198,14 +1285,17 @@
   "cat": "anim",
   "tier": "core",
   "title": "Resident Evil: Vendetta",
+  "logline": "Chris asks Leon and Rebecca for help tracking a dealer with a new strain of the virus.",
   "date": "2017-05-27",
   "plat": "CG film",
   "mins": 97,
   "wiki": "Resident Evil: Vendetta",
   "note": "Chris, Leon and Rebecca. Leon does motorcycle gun-kata. Set after RE6.",
   "trivia": [
-   "Produced by Takashi Shimizu, creator of Ju-On, and directed by Takanori Tsujimoto.",
-   "Rebecca Chambers, now a university researcher, gets her biggest role since RE0."
+   "Takanori Tsujimoto directed it, with Ju-On creator Takashi Shimizu among the producers.",
+   "Matthew Mercer returns as Leon, and Kevin Dorman voices Chris.",
+   "The film starts with a BSAA search at a mansion in Mexico before moving to New York.",
+   "Rebecca is now a university researcher rather than the rookie medic seen in Resident Evil 0."
   ]
  },
  {
@@ -1214,6 +1304,7 @@
   "tier": "core",
   "tag": "Remake",
   "title": "Resident Evil 2",
+  "logline": "Leon and Claire shelter in the police station and look for a way out of Raccoon City.",
   "date": "2019-01-25",
   "plat": "Multi",
   "hrs": 9,
@@ -1252,9 +1343,10 @@
   ],
   "note": "Mr. X's footsteps will live in your head rent-free.",
   "trivia": [
-   "Built on the RE Engine and directed by Kazunori Kadoi and Yasuhiro Seto.",
-   "Its demo gave you exactly 30 minutes, and that '1-Shot Demo' timer couldn't be reset.",
-   "Mr. X's hat became an internet meme within days of launch."
+   "Kazunori Kadoi and Yasuhiro Seto directed the remake in RE Engine.",
+   "The prerelease 1-Shot Demo originally enforced a single thirty-minute limit.",
+   "The free Ghost Survivors update added alternate outcomes for characters who die in the main story.",
+   "The Artbook and making-of material document a move away from the original’s static backgrounds and fixed camera angles."
   ],
   "tips": [
    "Mr. X can't enter save rooms. Use them to break his chase.",
@@ -1270,6 +1362,7 @@
   "tier": "core",
   "tag": "Remake",
   "title": "Resident Evil 3",
+  "logline": "Jill and Carlos try to get civilians onto a subway train with Nemesis loose in the streets.",
   "date": "2020-04-03",
   "plat": "Multi",
   "hrs": 6,
@@ -1305,9 +1398,10 @@
   ],
   "note": "Short and punchy. It cuts a lot from the original (the clock tower, live selections), so play both.",
   "trivia": [
-   "Shipped bundled with the multiplayer game Resistance.",
-   "Jill's face is modeled on Russian model Sasha Zotova.",
-   "Several 1999 locations, including the Clock Tower interior and the park, were cut or shortened, which is what fan mods like Last Escape aim to restore."
+   "Resident Evil Resistance was included with the release.",
+   "Jill’s face is modeled on Sasha Zotova.",
+   "The original’s live-selection prompts gave way to one continuous version of the story.",
+   "The remake’s Carlos section takes him to the R.P.D., a stop the original assigned to Jill."
   ],
   "tips": [
    "Dodge at the last moment for a perfect dodge (Jill slows time and auto-aims; Carlos counters).",
@@ -1320,6 +1414,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil Resistance",
+  "logline": "Four captives work their way out of an Umbrella experiment while a mastermind sets traps remotely.",
   "date": "2020-04-03",
   "plat": "Multi",
   "hrs": 3,
@@ -1331,8 +1426,10 @@
   "how": "It came bundled with Resident Evil 3 (2020).",
   "note": "Asymmetric 4v1 multiplayer: four survivors against an Umbrella Mastermind.",
   "trivia": [
-   "An asymmetric 4-vs-1 game: four survivors against a Mastermind who places traps and monsters.",
-   "Developed by NeoBards Entertainment with Capcom."
+   "NeoBards Entertainment developed it with Capcom.",
+   "It was first shown under the name Project Resistance.",
+   "Jill was added as a playable survivor in a post-launch update.",
+   "Nicholai is among the playable masterminds and can call in Nemesis."
   ],
   "tips": [
    "As a survivor, stick together and share keys. The timer is shared."
@@ -1343,6 +1440,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil Village",
+  "logline": "Ethan follows his missing infant daughter into a mountain village under Mother Miranda’s control.",
   "date": "2021-05-07",
   "plat": "Multi",
   "hrs": 10,
@@ -1368,8 +1466,10 @@
   ],
   "note": "Ethan returns. Castle Dimitrescu, then House Beneviento. You'll know when you get there.",
   "trivia": [
-   "Lady Dimitrescu went viral before launch. Capcom confirmed she's 2.9 m (9'6\") tall, including her hat and heels.",
-   "The story is built around four lords, each with a different style of horror."
+   "Capcom confirmed that Lady Dimitrescu is 2.9 m tall, counting her hat and heels.",
+   "The Maiden demo follows a different playable character from the main game.",
+   "The prerelease gameplay demo had separate village and castle sections, with time limits for both.",
+   "Capcom added an optional third-person camera for the main campaign through the Winters’ Expansion."
   ],
   "tips": [
    "Hunt animals and bring the meat to the Duke for dishes that permanently raise your health and defense.",
@@ -1383,14 +1483,17 @@
   "tier": "core",
   "tag": "Series",
   "title": "Resident Evil: Infinite Darkness",
+  "logline": "An outbreak at the White House puts Leon and Claire on the trail of a military cover-up.",
   "date": "2021-07-08",
   "plat": "Netflix · 4 episodes",
   "mins": 100,
   "wiki": "Resident Evil: Infinite Darkness",
   "note": "Leon and Claire in a White House conspiracy, set between RE4 and RE5.",
   "trivia": [
-   "A four-episode CG series on Netflix, set in 2006.",
-   "Leon and Claire share the lead."
+   "Netflix released it as four episodes on the same day.",
+   "Nick Apostolides and Stephanie Panisello reprised Leon and Claire from the Resident Evil 2 remake.",
+   "TMS Entertainment produced the series and Quebico handled CG animation.",
+   "Eiichirō Hasumi directed the series after directing the live-action Assassination Classroom films."
   ]
  },
  {
@@ -1398,14 +1501,17 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil: Welcome to Raccoon City",
+  "logline": "Claire returns to Raccoon City as the police discover what Umbrella left behind.",
   "date": "2021-11-24",
   "plat": "Theatrical",
   "mins": 107,
   "wiki": "Resident Evil: Welcome to Raccoon City",
   "note": "A low-budget reboot that adapts RE1 and RE2 at once. The sets are faithful to the games.",
   "trivia": [
-   "Directed by Johannes Roberts, it adapts RE1 and RE2 together in one night in 1998.",
-   "Kaya Scodelario plays Claire and Avan Jogia plays Leon."
+   "Johannes Roberts drew on the first two games and put both stories into the same night.",
+   "The production used video-game reference material when rebuilding the police station and mansion.",
+   "The film was shot in and around Greater Sudbury, Ontario.",
+   "A scene after the credits introduces Ada Wong, played by Lily Gao, who later voiced Ada in the Resident Evil 4 remake."
   ]
  },
  {
@@ -1414,14 +1520,17 @@
   "tier": "hate",
   "tag": "Series",
   "title": "Resident Evil (Netflix series)",
+  "logline": "Two sisters move to New Raccoon City, where their father is testing a new drug for Umbrella.",
   "date": "2022-07-14",
   "plat": "Netflix · 8 episodes",
   "mins": 480,
   "wiki": "Resident Evil (TV series)",
   "note": "Albert Wesker's twin daughters in New Raccoon City. Cancelled after one season.",
   "trivia": [
-   "Lance Reddick plays several Albert Weskers.",
-   "Netflix cancelled it after one season."
+   "Lance Reddick plays Albert Wesker and multiple versions of him in the same season.",
+   "The series alternates between New Raccoon City in 2022 and the aftermath in 2036.",
+   "Tamara Smart and Siena Agudong play the teenage Jade and Billie. Ella Balinska and Adeline Rudolph play the adults.",
+   "Showrunner Andrew Dabb previously worked on Supernatural."
   ]
  },
  {
@@ -1430,6 +1539,7 @@
   "tier": "core",
   "tag": "DLC",
   "title": "Village: Shadows of Rose",
+  "logline": "Rose Winters enters the Megamycete’s memories looking for a way to lose her powers.",
   "date": "2022-10-28",
   "plat": "Multi",
   "hrs": 3,
@@ -1441,8 +1551,10 @@
   "how": "Included in the Gold Edition.",
   "note": "Rosemary Winters, sixteen years later. Closes out the Winters saga.",
   "trivia": [
-   "Village's story DLC moves to a third-person camera and stars Rose Winters.",
-   "Village's main campaign also gained an optional third-person mode in the same update."
+   "Shadows of Rose is the playable story in the Winters’ Expansion and uses a third-person camera throughout.",
+   "Rose goes through distorted versions of places Ethan visited. The studio uses familiar layouts so that changes to them stand out.",
+   "The same release added Lady Dimitrescu, Heisenberg and Chris to The Mercenaries Additional Orders.",
+   "The DLC turns one of the main game’s safe ornaments, the Duke’s familiar figure, into a threat."
   ],
   "tips": [
    "Rose's powers purge the mold blocking some paths. Watch her meter."
@@ -1453,6 +1565,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil Re:Verse",
+  "logline": "Series characters fight for points and return as bioweapons after they die.",
   "date": "2022-10-28",
   "plat": "Multi",
   "hrs": 0,
@@ -1464,8 +1577,10 @@
   "how": "Delisted in March 2025, servers off June 29, 2025. You can't play it.",
   "note": "A free checkmark. Take it.",
   "trivia": [
-   "Planned to launch with Village in 2021, it was delayed to October 2022.",
-   "It was shut down less than three years later, in June 2025."
+   "It was announced as a bonus for Village, then shipped in October 2022 after a delay.",
+   "Dead players could return as bioweapons in the same match.",
+   "The art direction used a comic-style filter, which could be switched off.",
+   "Capcom ended service in June 2025."
   ]
  },
  {
@@ -1474,6 +1589,7 @@
   "tier": "core",
   "tag": "Remake",
   "title": "Resident Evil 4",
+  "logline": "Leon heads to a Spanish village to find Ashley Graham, while the villagers close in around him.",
   "date": "2023-03-24",
   "plat": "Multi",
   "hrs": 16,
@@ -1499,9 +1615,10 @@
   ],
   "note": "The rare remake that holds up next to an original this good.",
   "trivia": [
-   "It sold three million copies in two days.",
-   "Leon is voiced and motion-captured by Nick Apostolides, who also played him in the RE2 remake.",
-   "The knife parry lets you block almost any attack, chainsaws included."
+   "Capcom reported three million copies sold in the first two days.",
+   "Nick Apostolides returned as Leon after playing him in the Resident Evil 2 remake.",
+   "Ashley’s appearance is based on model Ella Freya, while Genevieve Buechner provides her English voice.",
+   "The Mercenaries mode was added as a free update after launch."
   ],
   "tips": [
    "Parry with the knife. Most attacks can be parried, and a perfect parry staggers the enemy.",
@@ -1515,14 +1632,17 @@
   "cat": "anim",
   "tier": "core",
   "title": "Resident Evil: Death Island",
+  "logline": "Separate investigations bring Leon, Jill and the others to a prison tour on Alcatraz.",
   "date": "2023-07-07",
   "plat": "CG film",
   "mins": 91,
   "wiki": "Resident Evil: Death Island",
   "note": "Leon, Chris, Jill, Claire and Rebecca together on Alcatraz. Set after Infinite Darkness.",
   "trivia": [
-   "The first CG film to put Leon, Chris, Jill, Claire and Rebecca together.",
-   "It's set on and around Alcatraz."
+   "It puts Leon, Chris, Jill, Claire and Rebecca together in one of the CG films for the first time.",
+   "Eiichirō Hasumi directed it after Infinite Darkness.",
+   "Nicole Tompkins returns as Jill after voicing her in the Resident Evil 3 remake.",
+   "The opening goes back to Raccoon City in 1998, while most of the film takes place in 2015."
   ]
  },
  {
@@ -1531,6 +1651,7 @@
   "tier": "core",
   "tag": "DLC",
   "title": "RE4: Separate Ways",
+  "logline": "Ada Wong searches for the Amber while Leon tries to get Ashley out.",
   "date": "2023-09-21",
   "plat": "Multi",
   "hrs": 5,
@@ -1542,8 +1663,10 @@
   "how": "Included in the Gold Edition.",
   "note": "Ada's side of the story, rebuilt with new areas.",
   "trivia": [
-   "Ada is voiced by Lily Gao.",
-   "Her grappling hook doubles as a way to close distance for melee attacks."
+   "The original Separate Ways debuted on PlayStation 2. The 2005 GameCube release only included Assignment Ada.",
+   "Lily Gao voices Ada in the remake. She had already played the character in Welcome to Raccoon City.",
+   "The remake promotes Luis to a recurring partner in Ada’s storyline.",
+   "The laser corridor is staged here with Ada, a callback to a sequence shared by the original Resident Evil 4 and the first live-action film."
   ],
   "tips": [
    "Ada's grapple can pull you to an enemy for a melee hit. Use it to save ammo."
@@ -1554,6 +1677,7 @@
   "cat": "game",
   "tier": "hate",
   "title": "Resident Evil Survival Unit",
+  "logline": "Build a base and send familiar Resident Evil characters out for supplies in a mobile strategy game.",
   "date": "2025-11-17",
   "plat": "iOS / Android",
   "hrs": 0,
@@ -1563,10 +1687,12 @@
    "Mobile only"
   ],
   "how": "No PC version. iOS and Android only.",
-  "note": "A free-to-play strategy game set alongside RE2 and RE3.",
+  "note": "A free-to-play mobile spin-off with a roster drawn from across the series.",
   "trivia": [
-   "A real-time strategy take on the series, with base management, published by Aniplex and co-developed by Korea's JOYCITY.",
-   "It launched worldwide in November 2025 in 151 countries and regions."
+   "Aniplex published the game and developed it with JOYCITY, the studio behind several mobile strategy games.",
+   "It launched internationally in November 2025.",
+   "The abandoned mansion in its marketing is the player’s stronghold, a place restored over time instead of a set visited once.",
+   "The official app listing names characters from several periods of the franchise, including Leon, Claire, Jill and Wesker."
   ]
  },
  {
@@ -1574,6 +1700,7 @@
   "cat": "game",
   "tier": "core",
   "title": "Resident Evil Requiem",
+  "logline": "FBI analyst Grace Ashcroft returns to the hotel where her mother died to investigate a new string of deaths.",
   "date": "2026-02-27",
   "plat": "Multi",
   "wiki": "Resident Evil Requiem",
@@ -1598,8 +1725,10 @@
   ],
   "note": "RE9, with Grace Ashcroft as the lead. Play Outbreak first for her mother's story.",
   "trivia": [
-   "Announced at Summer Game Fest in June 2025 and released February 27, 2026.",
-   "Its lead, FBI analyst Grace Ashcroft, is the daughter of Outbreak's Alyssa Ashcroft."
+   "The game was announced at Summer Game Fest in June 2025 for a February 2026 release.",
+   "Grace can be played in either a first-person or third-person view.",
+   "Leon’s co-lead role was revealed after the initial announcement focused on Grace.",
+   "The story takes place in October 2026, twenty-eight years after the destruction of Raccoon City."
   ],
   "tips": [
    "Treat it like classic survival horror: save often, conserve supplies, and don't fight what you can avoid."
@@ -1610,13 +1739,16 @@
   "cat": "live",
   "tier": "core",
   "title": "Resident Evil",
+  "logline": "A medical courier makes a delivery in Raccoon City as the outbreak spreads through the streets.",
   "date": "2026-09-18",
   "plat": "Theatrical",
   "wiki": "Resident Evil (2026 film)",
-  "note": "Zach Cregger's reboot. Biggest opening in franchise history, and the best-reviewed RE film by a wide margin. Save it for last.",
+  "note": "Zach Cregger’s film follows a medical courier pulled into the Raccoon City outbreak.",
   "trivia": [
-   "Directed by Zach Cregger, who also made Barbarian and Weapons.",
-   "A fresh adaptation with no ties to the Paul W.S. Anderson films or Welcome to Raccoon City."
+   "Writer-director Zach Cregger previously made Barbarian and Weapons.",
+   "Cregger wrote the screenplay with Shay Hatten.",
+   "Austin Abrams previously worked with Cregger on Weapons.",
+   "The film starts a separate continuity from both the Anderson series and Welcome to Raccoon City."
   ]
  }
 ]

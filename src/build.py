@@ -3,7 +3,7 @@
   python build.py                      -> ../index.html (standalone page you can double-click)
   python build.py <publish page path>  -> also writes the skeleton-less page used for the online artifact
 """
-import json, sys
+import base64, json, sys
 from pathlib import Path
 
 here = Path(__file__).parent
@@ -20,7 +20,22 @@ for it in data:
 def blob(x):
     return json.dumps(x, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
 
-html = (here / "template.html").read_text(encoding="utf-8").replace("__DATA__", blob(data)).replace("__META__", blob(meta)).replace("__QUIZ__", blob(quiz)).replace("__LORE__", blob(lore))
+tier_covers = {}
+for it in data:
+    cover = here.parent / "images" / f"{it['id']}.jpg"
+    if cover.exists():
+        tier_covers[it["id"]] = base64.b64encode(cover.read_bytes()).decode("ascii")
+
+# Inline the stamp mask so a double-clicked file can render it.
+stamp_mask = here.parent / "images" / "tex" / "stamp.png"
+stamp_url = "data:image/png;base64," + base64.b64encode(stamp_mask.read_bytes()).decode("ascii")
+html = ((here / "template.html").read_text(encoding="utf-8")
+        .replace("__DATA__", blob(data))
+        .replace("__META__", blob(meta))
+        .replace("__QUIZ__", blob(quiz))
+        .replace("__LORE__", blob(lore))
+        .replace("__TIER_COVERS__", blob(tier_covers))
+        .replace("__STAMP_MASK__", stamp_url))
 
 head = ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">'

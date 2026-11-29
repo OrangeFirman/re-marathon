@@ -6,9 +6,10 @@ Open it
 
 Where progress is saved
   In the browser you open it with. Chrome and Edge each keep their own copy.
-  To move progress between this copy and the online one, use "Copy save code"
-  and "Load save code" at the bottom of the page. The code carries your clears,
-  ratings, notes and quiz scores. Codes made before notes existed still load.
+  Use Backup & restore in Files to download or copy a backup. Load it in
+  another updated copy of the tracker to transfer clears, ratings, play logs,
+  quiz progress and the marathon route. Older REM1 save codes still load.
+  Restoring a backup keeps the previous local save available for rollback.
 
 Mod dates
   The page checks Nexus Mods and GitHub for fresh "Updated" dates each time it

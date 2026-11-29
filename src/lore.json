@@ -5,9 +5,28 @@
   "when": "1966",
   "era": "origins",
   "t": "The flower in the caves",
-  "d": "Oswell Spencer, James Marcus and Edward Ashford follow a legend to the Ndipaya kingdom in West Africa. Under the ruins grows the Stairway to the Sun, a flower that carries the Progenitor virus. Everything that follows grows from this one find.",
+  "d": "Spencer, Marcus and Edward Ashford follow a lead to the Ndipaya ruins in 1966. The expedition finds the flower beneath the ruins of the Ndipaya kingdom. Locally it is called Stairway to the Sun. The follow-up reports Chris and Sheva read decades later show that getting access to the site and keeping the discovery secret became priorities for Spencer.",
   "src": [
    "re5"
+  ],
+  "details": [
+   "The find also divides the three men. Spencer pursues the larger project from afar, Marcus develops his own line of research, and the Ashford family eventually works on a separate branch. Resident Evil 5 lets you trace the expedition through the records and through the ruins themselves.",
+   "In Resident Evil 5, the expedition belongs to the paperwork until Chris and Sheva reach the underground garden. The flowers are still there, growing within reach of Tricell's laboratory. The visit puts the old discovery and the people profiting from it in the same place."
+  ],
+  "image": {
+   "alt": "Chris and Sheva outdoors in Resident Evil 5",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/21690/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 5 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_5"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/21690/"
+   }
   ]
  },
  {
@@ -16,9 +35,28 @@
   "when": "1967",
   "era": "origins",
   "t": "The Arklay mansion",
-  "d": "Spencer has the architect George Trevor build a mansion in the Arklay Mountains, full of traps and hidden passages, with a laboratory underneath. When it is finished, Trevor's wife and daughter Lisa are taken for experiments, and Trevor himself never leaves the house.",
+  "d": "George Trevor's own journals describe a client who knew how the house worked well enough to use its passages against him. His family arrived ahead of him. By the time Trevor realized that their host was keeping him there, he was already testing routes he had designed himself.",
   "src": [
    "remake"
+  ],
+  "details": [
+   "The remake pairs Trevor's records with Lisa's story. Her father knew the layout of the mansion. Lisa was left to live in the places most visitors would never see, including the tunnels beneath the estate. This is background introduced by the 2002 remake.",
+   "Trevor's account ends underground, where he finds a gravestone with his own name. The mansion later memorializes its benefactors in portraits and plaques, while the man who drew its plans disappears into a passage only he and his captors knew."
+  ],
+  "image": {
+   "alt": "A dark room in the Spencer mansion",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/304240/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_(2002_video_game)"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/304240/"
+   }
   ]
  },
  {
@@ -27,10 +65,29 @@
   "when": "1968",
   "era": "origins",
   "t": "Umbrella is founded",
-  "d": "Spencer, Marcus and Ashford found Umbrella: a pharmaceutical company on the surface, a bioweapons program underneath. Edward Ashford dies the same year, and his family's influence starts to slip.",
+  "d": "The pharmaceutical company's public business gave the founders a way to build labs, employ researchers and move people between sites under one name. The training facility later turns out to be another piece of that arrangement. Its director, James Marcus, was grooming recruits as well as running experiments.",
   "src": [
    "re0",
    "uc"
+  ],
+  "details": [
+   "Edward Ashford's death took one founder out of the picture early. His son Alexander continued the family's work. Marcus and Spencer, meanwhile, diverged sharply over control of the research, with consequences seen in Resident Evil 0.",
+   "By the time Rebecca and Billy arrive, the training center's classrooms and lecture hall sit above rooms Marcus once kept from the staff. His notes survived the closure. They let Rebecca match the name in the reports to the man on the monitors."
+  ],
+  "image": {
+   "alt": "The main hall of the Umbrella training facility",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/339340/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 0 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/339340/"
+   }
   ]
  },
  {
@@ -39,9 +96,28 @@
   "when": "1978",
   "era": "origins",
   "t": "The t-Virus",
-  "d": "At Umbrella's training facility, James Marcus splices the Progenitor virus with leech DNA. The result is the Tyrant virus, the t-Virus, and the foundation of Umbrella's B.O.W. research.",
+  "d": "By 1978, Marcus has developed the strain he calls the t-Virus. Marcus describes his work in a diary found at the training facility. For the player, that record explains why a site that looks like a school has containment rooms below it, and why the creatures on the Ecliptic Express are connected to a decades-old Umbrella project.",
   "src": [
    "re0"
+  ],
+  "details": [
+   "This is an early chapter of the t-Virus story. Umbrella's later facilities developed their own descendants and applications, so the infections seen at the mansion, in the city and on the train do not all play out in the same way.",
+   "Marcus dates the discovery in his diary. There are years between his early entries and the notes where he begins to worry about Spencer's interest in the work. The pages give the abandoned training school a history that predates the train crash by two decades."
+  ],
+  "image": {
+   "alt": "Characters in an industrial interior in Resident Evil 0",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/339340/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 0 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/339340/"
+   }
   ]
  },
  {
@@ -50,9 +126,24 @@
   "when": "1983",
   "era": "origins",
   "t": "Alexia goes to sleep",
-  "d": "Alexia Ashford, a child prodigy, perfects the t-Veronica virus and puts herself into cryogenic sleep for fifteen years so her body can adapt to it. Her twin brother Alfred guards her secret alone.",
+  "d": "In 1983 Alexia puts herself into cryogenic sleep for fifteen years while her body adapts to t-Veronica. The Ashfords' family history is pieced together from portraits, home movies and records left in their facilities. Alfred protects the family's work after his sister seals herself away. Fifteen years of isolation leave him intensely protective of what remains of the family.",
   "src": [
    "cv"
+  ],
+  "details": [
+   "The long sleep explains why the same investigation takes Claire and Chris from a prison island to an Antarctic facility. The two sites are connected by the Ashfords' aircraft and by a secret Alfred has kept since childhood.",
+   "The home movie gives Claire a glimpse of the twins as children. Later, Alexander's recorded message supplies his side of the family history and explains why he left a means of stopping Alexia. Alfred acts as if the reputation of the Ashfords can still be preserved. His father's recording suggests he had already given up on that."
+  ],
+  "image": {
+   "alt": "Cover art for Resident Evil Code: Veronica",
+   "credit": "Original cover art (illustrative)",
+   "url": "https://en.wikipedia.org/wiki/Resident_Evil_%E2%80%93_Code%3A_Veronica"
+  },
+  "references": [
+   {
+    "name": "Resident Evil – Code: Veronica story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_%E2%80%93_Code%3A_Veronica"
+   }
   ]
  },
  {
@@ -61,9 +152,28 @@
   "when": "1988",
   "era": "origins",
   "t": "The death of James Marcus",
-  "d": "Spencer orders Marcus killed to take control of his research. Two of Marcus's own students, Albert Wesker and William Birkin, carry it out. His leeches carry on without him.",
+  "d": "Wesker and Birkin were once students of Marcus. They are present for the assassination ordered by Spencer at the training facility, and Birkin takes over his research. The official appearance of a closed site leaves very little evidence of what happened to its director.",
   "src": [
    "re0"
+  ],
+  "details": [
+   "The creature that appears years later has absorbed Marcus's memories and takes his form. It treats the assassination as a personal debt and blames Umbrella for it, which explains the otherwise disconnected attacks on the train and in the mountains.",
+   "The confrontation takes place at the facility where Marcus was killed. The figure Rebecca and Billy meet can tell them what happened there because it remembers his death. Its appearance briefly makes the shuttered school look as if its director never left."
+  ],
+  "image": {
+   "alt": "Rebecca in an interior from Resident Evil 0",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/339340/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 0 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/339340/"
+   }
   ]
  },
  {
@@ -72,10 +182,29 @@
   "when": "July 23, 1998",
   "era": "raccoon",
   "t": "The Ecliptic Express",
-  "d": "S.T.A.R.S. Bravo Team crashes in the Arklay forest. Rookie medic Rebecca Chambers finds a stalled train full of the infected, and teams up with Billy Coen, a convicted Marine she was sent to arrest.",
+  "d": "Bravo Team had been sent to investigate the murders around the Arklay Mountains. After the team's helicopter comes down, Rebecca boards the stalled Umbrella train and finds its passengers already infected. The train starts moving again, carrying her and escaped prisoner Billy Coen farther from her team.",
   "src": [
    "re0",
    "uc"
+  ],
+  "details": [
+   "Their escape brings them to Umbrella's old training facility. Rebecca follows the chain from the leech attack back to James Marcus, then parts ways with Billy before making her way to the mansion.",
+   "Inside the train, Umbrella's staff left orders and messages among the dinner tables and luggage. The railcars still look like part of a working passenger service. By the time Rebecca and Billy reach the brakes, the cars are carrying them straight back toward the company that put them on the line."
+  ],
+  "image": {
+   "alt": "A passenger car on the Ecliptic Express",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/339340/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 0 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Zero"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/339340/"
+   }
   ]
  },
  {
@@ -84,11 +213,30 @@
   "when": "July 24, 1998",
   "era": "raccoon",
   "t": "The Mansion Incident",
-  "d": "Alpha Team goes looking for Bravo and is chased into the Spencer mansion. Chris, Jill, Barry and Rebecca find the lab underneath, and learn their own captain led them there.",
+  "d": "Alpha Team comes looking for the missing Bravo officers. Once inside the mansion, the team splits up and works the estate in pieces, including a guardhouse and the underground laboratory. The playable routes show different combinations of who reaches those rooms and who survives them.",
   "src": [
    "re1",
    "remake",
    "uc"
+  ],
+  "details": [
+   "What connects the routes is the discovery that Umbrella operated the lab and that Wesker, their own captain, knew about it. The mansion's destruction removes most of the physical evidence the survivors have just found.",
+   "Brad Vickers stays airborne after the first attack and becomes the team's way out. Reaching the helipad requires power from the laboratory. A survivor firing a flare can call Brad back to the estate the team had to flee at the start of the night."
+  ],
+  "image": {
+   "alt": "A staircase inside the Spencer mansion",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/304240/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_(1996_video_game)"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/304240/"
+   }
   ]
  },
  {
@@ -97,11 +245,30 @@
   "when": "September 1998",
   "era": "raccoon",
   "t": "Birkin's last sample",
-  "d": "An Umbrella special-forces team ambushes William Birkin in his lab under Raccoon City to take the G-Virus. Dying, he injects himself. In the fight, t-Virus samples shatter in the sewers, and the rats carry them into the city.",
+  "d": "Birkin has been developing G beneath the city, and Umbrella sends a team after his samples before he can take them elsewhere. His recovery after the shooting turns the retrieval into a disaster. The sewers become one of the paths by which the outbreak reaches the streets.",
   "src": [
    "re2",
    "re2r",
    "darkside"
+  ],
+  "details": [
+   "The two versions of Resident Evil 2 stage the raid and its aftermath differently. Both connect Birkin's decision to use G and Umbrella's attempt to recover G to the emergency Leon and Claire encounter. Sherry's story makes the cost of her father's work personal.",
+   "The operation cost Umbrella most of the team it sent to the laboratory. HUNK is the exception. His playable escape in The 4th Survivor runs from the sewers to the police station, through the same city the company had sent him into to secure its property."
+  ],
+  "image": {
+   "alt": "An Umbrella soldier in the Resident Evil 2 remake",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/883710/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 2 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_2"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/883710/"
+   }
   ]
  },
  {
@@ -110,10 +277,25 @@
   "when": "Late September 1998",
   "era": "raccoon",
   "t": "Eight civilians",
-  "d": "A cop, a waitress, a doctor, a subway worker and others are trapped in J's Bar as the city turns. Among them is Alyssa Ashcroft, a journalist chasing the Umbrella story.",
+  "d": "Outbreak follows a cast of eight Raccoon City residents, including reporter Alyssa Ashcroft, police officer Kevin Ryman and doctor George Hamilton. The scenarios overlap with the larger disaster, but the group you take through each location changes with the players or the AI.",
   "src": [
    "outbreak",
    "outbreak2"
+  ],
+  "details": [
+   "The two games show what the disaster looks like away from Leon and Jill. A bar barricade, a packed hospital and a zoo are all places someone might have expected to find help. The survivors have to make their own routes between them.",
+   "At J's Bar, the first emergency is a patron attacking a member of staff. What the group does next is mundane and urgent: push things against a door, find a way through the building and get outside. The map widens later. That room is the last time most of them can pretend the trouble is somewhere else."
+  ],
+  "image": {
+   "alt": "The playable cast of Resident Evil Outbreak",
+   "credit": "Title artwork / SteamGridDB (illustrative)",
+   "url": "https://www.steamgriddb.com/game/37117"
+  },
+  "references": [
+   {
+    "name": "Resident Evil Outbreak story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Outbreak"
+   }
   ]
  },
  {
@@ -122,10 +304,29 @@
   "when": "September 28, 1998",
   "era": "raccoon",
   "t": "Jill's last escape",
-  "d": "Jill Valentine fights her way out of her apartment into a city that's already lost. Umbrella releases a pursuit Tyrant, Nemesis, to hunt the surviving S.T.A.R.S. members. She meets Carlos Oliveira, a mercenary from Umbrella's own rescue team.",
+  "d": "The original sends Jill toward the Clock Tower with Carlos, Mikhail and Nikolai. The 2020 remake instead puts a subway evacuation at the center of their first plan. Both make Nemesis a personal pursuit aimed at the surviving members of S.T.A.R.S.",
   "src": [
    "re3",
    "re3r"
+  ],
+  "details": [
+   "Jill's search for a way out begins before Leon and Claire arrive and ends after their escape. Carlos goes from taking orders for an Umbrella rescue unit to risking his life to get Jill out of the city.",
+   "In both tellings, Jill falls ill and the hospital visit becomes Carlos's problem. His goal changes from getting people to an extraction point to finding treatment for one person. Time passes while Jill is unconscious, so by the time she can move again the city has already lost much of what remained of its evacuation effort."
+  ],
+  "image": {
+   "alt": "Nemesis breaking through a barrier",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/952060/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 3: Nemesis story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/952060/"
+   }
   ]
  },
  {
@@ -134,11 +335,30 @@
   "when": "September 29, 1998",
   "era": "raccoon",
   "t": "A rookie's first day",
-  "d": "Leon Kennedy reports for his first shift at the R.P.D. and Claire Redfield arrives looking for her brother. A crash splits them up on the way in. They cross paths again in the police station and the labs below, along with Ada Wong and Birkin's daughter Sherry.",
+  "d": "Leon is due to start work at the R.P.D. Claire comes to Raccoon City to find Chris. The police station offers the appearance of safety, but most of the people who could have told them what happened are already gone.",
   "src": [
    "re2",
    "re2r",
    "darkside"
+  ],
+  "details": [
+   "Their paths lead through the sewers into Umbrella's research complex. Claire takes responsibility for Sherry Birkin, and Leon helps Ada Wong pursue her own investigation. The original and remake use different encounters to reach the same broad outcome.",
+   "Marvin Branagh is one of the few officers left to explain anything. The station's own records give a fuller picture of the people who had tried to hold it before Leon and Claire arrived. Rooms with desks and duty rosters gradually give way to the traces of a failed shelter."
+  ],
+  "image": {
+   "alt": "Leon outside the Raccoon City Police Department",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/883710/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 2 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_2"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/883710/"
+   }
   ]
  },
  {
@@ -147,10 +367,30 @@
   "when": "October 1, 1998",
   "era": "raccoon",
   "t": "Raccoon City is erased",
-  "d": "At dawn the U.S. government launches a missile at Raccoon City to contain the outbreak. The city, and almost everyone still in it, is gone.",
+  "d": "The government decides to destroy Raccoon City before the infection spreads farther. Jill and Carlos learn of the strike while they are still trying to escape. The original lets the player reach the final extraction through different routes, including one where Barry intervenes.",
   "src": [
    "re3",
-   "re3r"
+   "re3r",
+   "uc"
+  ],
+  "details": [
+   "The city is gone by the time either version of Jill's story ends. Leon, Claire and Sherry have already escaped. The survivors spend years living with the knowledge that their home and much of the evidence against Umbrella were destroyed together.",
+   "The original closes on the escape helicopter leaving a city the survivors can no longer return to. The remake adds a quiet scene after the credits: someone picks up a broken vial. The scene leaves the person's identity open, and keeps one piece of physical evidence in view after the rest of the city is gone."
+  ],
+  "image": {
+   "alt": "Jill in an underground facility near the end of Resident Evil 3",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/952060/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 3: Nemesis story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_3%3A_Nemesis"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/952060/"
+   }
   ]
  },
  {
@@ -159,10 +399,29 @@
   "when": "December 1998",
   "era": "raccoon",
   "t": "Rockfort Island",
-  "d": "Claire is caught raiding an Umbrella facility in Paris and shipped to a prison island run by Alfred Ashford. With fellow inmate Steve Burnside she follows the Ashfords' trail to Antarctica, and Chris comes after her.",
+  "d": "After escaping Raccoon City, Claire breaks into an Umbrella facility in Paris while looking for Chris. She is taken to Rockfort, an Umbrella prison run by Alfred Ashford, and released from her cell after a raid leaves the island in turmoil.",
   "src": [
    "cv",
    "darkside"
+  ],
+  "details": [
+   "Claire works with Steve Burnside to get off the island. Their escape plane instead takes them to another Ashford facility in Antarctica. Chris follows after receiving Claire's message through Leon, and discovers that Wesker is looking for the Ashfords' research too.",
+   "Steve learns what happened to his father in the prison before he learns what the Ashfords have been hiding. His history puts an ordinary name to the people brought to Rockfort. Claire has a brother outside the island who can come looking for her. Steve has spent his time there answering for someone else's decisions."
+  ],
+  "image": {
+   "alt": "Claire and Chris Redfield in Code: Veronica key art",
+   "credit": "Title artwork / SteamGridDB (illustrative)",
+   "url": "https://www.steamgriddb.com/game/34117"
+  },
+  "references": [
+   {
+    "name": "Resident Evil – Code: Veronica story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_%E2%80%93_Code%3A_Veronica"
+   },
+   {
+    "name": "Capcom’s 2027 remake overview",
+    "url": "https://www.residentevil.com/veronica/en-us/"
+   }
   ]
  },
  {
@@ -171,9 +430,24 @@
   "when": "2002",
   "era": "after",
   "t": "Operation Javier",
-  "d": "Leon and his new partner Jack Krauser fly into South America to arrest drug lord Javier Hidalgo, who has been buying B.O.W.s and keeping a terrible secret about his daughter.",
+  "d": "The Darkside Chronicles sends Leon and Krauser to find Javier Hidalgo in South America. Manuela, Javier's daughter, becomes the key to understanding why he has been buying Umbrella's work and why villages have gone silent.",
   "src": [
    "darkside"
+  ],
+  "details": [
+   "The mission gives Krauser firsthand experience of the power Umbrella’s weapons can offer. His stay in South America and the injury he sustains explain some of what Leon encounters when they meet again.",
+   "Manuela's part of the mission gives Leon and Krauser access to the household behind the disappearances. She is both the person they came to understand and the person who can help them get out. The Darkside Chronicles frames the mission partly through Krauser's account, giving him room to say what he thought of Leon at the time."
+  ],
+  "image": {
+   "alt": "Leon and Claire in The Darkside Chronicles key art",
+   "credit": "Title artwork / SteamGridDB (illustrative)",
+   "url": "https://www.steamgriddb.com/game/5253669"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: The Darkside Chronicles story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_The_Darkside_Chronicles"
+   }
   ]
  },
  {
@@ -182,20 +456,54 @@
   "when": "February 2003",
   "era": "after",
   "t": "Umbrella's end",
-  "d": "Chris and Jill lead a raid on Umbrella's last stronghold in the Caucasus mountains of Russia. With the evidence it yields, Umbrella's business license is suspended, and the company collapses.",
+  "d": "Chris and Jill attack Umbrella's Caucasus facility and encounter its new weapon, T-A.L.O.S. The chapter plays out alongside Wesker's own attempt to retrieve the company's archive. He reaches its data storage while the other two are fighting their way through the site.",
   "src": [
    "uc"
+  ],
+  "details": [
+   "The raid is the last major fight against Umbrella as it existed in the early games. The destruction of its facility does not destroy its records or the market for its weapons. Those survive the company through people such as Wesker.",
+   "In the parallel raid, Wesker confronts Sergei Vladimir and leaves with the archive. The material helps the U.S. government make its case against Umbrella. Chris and Jill reach the end of the stronghold without seeing the bargain by which much of the company's history comes to light."
+  ],
+  "image": {
+   "alt": "The Umbrella Corporation emblem in The Umbrella Chronicles key art",
+   "credit": "Title artwork / SteamGridDB (illustrative)",
+   "url": "https://www.steamgriddb.com/game/5255985"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: The Umbrella Chronicles story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_The_Umbrella_Chronicles"
+   }
   ]
  },
  {
   "id": "terragrigia",
-  "k": "2004",
+  "k": "2004-11-anchor",
   "when": "2004",
   "era": "after",
   "t": "The Terragrigia Panic",
-  "d": "A bioterrorist group called Veltro unleashes B.O.W.s in Terragrigia, a floating city on the Mediterranean. To stop the spread, the city is burned down by its own solar satellite.",
+  "d": "Veltro sends creatures through the streets of Terragrigia. Parker Luciani and Jessica Sherawat help cover the evacuation while the Federal Bioterrorism Commission loses control. Morgan Lansdale orders the use of the city's orbital solar relay, which burns the city.",
   "src": [
    "rev1"
+  ],
+  "details": [
+   "Later investigations reveal that the clean public story of a terrorist attack leaves out Lansdale's role. A year after the evacuation, the Queen Zenobia becomes the means of reopening the case. The Panic is shown in flashbacks in Revelations.",
+   "Parker's account puts the FBC agents in the middle of the evacuation before the order comes from above. In the following year he is working for the BSAA. The change is part of why the ship investigation matters to him: he is revisiting a case he helped handle under Lansdale."
+  ],
+  "image": {
+   "alt": "A battle with Hunters in Revelations",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/222480/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Revelations story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Revelations"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/222480/"
+   }
   ]
  },
  {
@@ -204,10 +512,29 @@
   "when": "Autumn 2004",
   "era": "after",
   "t": "The President's daughter",
-  "d": "Six years after Raccoon City, Leon is now a government agent, sent to a village in rural Spain to find Ashley Graham. A cult called Los Iluminados has her, and its parasites, Las Plagas, have the villagers.",
+  "d": "Leon follows Ashley's trail from the village to a church, then to a castle and an island complex. The cult intends to send her home carrying its parasite and gain access to the U.S. government. Once Leon is infected too, both of them have to get free before leaving.",
   "src": [
    "re4",
    "re4r"
+  ],
+  "details": [
+   "The original and remake tell the mission with different routes and give Luis, Krauser and Ada different amounts of time. The rescue, the cult's plan and the pair's eventual escape are the common thread.",
+   "Luis offers help after seeing what has happened to Leon and Ashley. The original lets him reach them near the castle laboratory before Saddler kills him. In the remake, he gets Leon through the mines and leaves him the key to a lab on the island. Both give the pair a way to leave Spain alive."
+  ],
+  "image": {
+   "alt": "A view over the village rooftops",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/2050650/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 4 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_4"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/2050650/"
+   }
   ]
  },
  {
@@ -216,10 +543,29 @@
   "when": "Autumn 2004",
   "era": "after",
   "t": "Ada's assignment",
-  "d": "Running in the background of Leon's mission, Ada Wong is working for Wesker to bring back a Plaga sample, and keeps quietly saving Leon's life.",
+  "d": "Ada takes a job from Wesker while Leon is searching for Ashley. Her route runs through the same village, castle and island from different angles. She sometimes clears parts of the route without Leon ever knowing she was there.",
   "src": [
    "separateways",
    "re4"
+  ],
+  "details": [
+   "The two versions disagree on exactly how the sample changes hands. Both give Ada opportunities to reconsider who she is working for, even though Leon sees only the parts of the job that cross his route.",
+   "The bell in the village is a shared point of reference. Leon hears it during his first fight and watches the villagers leave. Ada's campaign supplies the person on the other end of that interruption. It is a small example of how the two routes can cross without stopping to show both sides at once."
+  ],
+  "image": {
+   "alt": "Ada Wong aiming a handgun",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/2109300/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 4 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_4"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/2109300/"
+   }
   ]
  },
  {
@@ -228,20 +574,54 @@
   "when": "2005",
   "era": "after",
   "t": "The Queen Zenobia",
-  "d": "Jill and her new partner Parker search a derelict cruise liner in the Mediterranean for a missing Chris. Veltro seems to be back, and the T-Abyss virus is aboard.",
+  "d": "Jill and Parker board the Queen Zenobia believing that Chris and Jessica went missing there. Instead they find a crew turned into creatures and evidence pointing back to Veltro. Their search eventually connects the ship to others of the same class and to the abandoned case at Terragrigia.",
   "src": [
    "rev1"
+  ],
+  "details": [
+   "The encounter on the ship is part of a wider investigation run by BSAA chief Clive O'Brian. The team ultimately finds evidence that can expose why the Federal Bioterrorism Commission allowed the earlier disaster to happen.",
+   "The evidence that finally reaches the public is found aboard the Queen Dido, a sister ship concealed in the ruins of Terragrigia. Jack Norman survived there with a recording of his dealings with Lansdale. Jill and Chris bring that recording back, and the FBC is dissolved."
+  ],
+  "image": {
+   "alt": "The Queen Zenobia’s ornate interior",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/222480/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Revelations story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Revelations"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/222480/"
+   }
   ]
  },
  {
   "id": "harvardville",
   "k": "2005-11",
-  "when": "2005",
+  "when": "November 2005",
   "era": "after",
   "t": "Harvardville Airport",
-  "d": "An infected passenger walks into a busy U.S. airport. Claire is in the terminal and Leon is sent in. The trail leads to WilPharma, a drug company, and to the G-Virus.",
+  "d": "Claire is in the terminal when the first infected appear. Leon joins a response team and helps get survivors out of the building. Someone then destroys the WilPharma vaccine shipment, making it clear the attack has a target beyond the airport itself.",
   "src": [
    "degeneration"
+  ],
+  "details": [
+   "The investigation leads to WilPharma's facilities and to Curtis Miller, whose family died in Raccoon City. He sees the attack as a way to force the government to reveal what happened there. For Claire, who now works with TerraSave, the case raises the question of who benefits from controlling the evidence.",
+   "Angela Miller is part of Leon's response team and Curtis's sister. The link makes the standoff inside WilPharma personal for her before she knows who supplied Curtis. Frederic Downing, the researcher who first takes Claire around the facility, turns out to have used the attacks to serve his own dealings."
+  ],
+  "image": {
+   "alt": "Leon and Claire in Degeneration key art",
+   "credit": "Film key art / Plex (illustrative)",
+   "url": "https://watch.plex.tv/movie/resident-evil-degeneration"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Degeneration story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Degeneration"
+   }
   ]
  },
  {
@@ -250,9 +630,24 @@
   "when": "2006",
   "era": "after",
   "t": "Infinite Darkness",
-  "d": "Lights go out at the White House and the infected appear in its halls. Leon is pulled into a conspiracy that goes back to a U.S. operation in the war-torn country of Penamstan.",
+  "d": "A security breach brings Leon and other agents to the White House shortly before an outbreak inside the building. Claire follows another lead from Penamstan, where a child's drawing records something that officials have tried to leave out of the war's history.",
   "src": [
    "infinitedarkness"
+  ],
+  "details": [
+   "The two investigations bring them back together. Claire wants the public to see the proof. Leon, caught between the evidence and the government he works for, makes a different call. That disagreement is where their part of the story ends.",
+   "The Penamstan investigation turns up a witness in Shen May. Her brother returned from the war infected, and her family hid him while officials kept the incident quiet. The evidence comes down to a chip she wants made public, which is why Leon's decision in the final scene has consequences for Claire's case."
+  ],
+  "image": {
+   "alt": "The main cast of Infinite Darkness",
+   "credit": "Film key art / Plex (illustrative)",
+   "url": "https://watch.plex.tv/show/resident-evil-infinite-darkness"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Infinite Darkness story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Infinite_Darkness"
+   }
   ]
  },
  {
@@ -261,9 +656,28 @@
   "when": "2006",
   "era": "after",
   "t": "Spencer's estate",
-  "d": "Acting on a tip, Chris and Jill find a dying Spencer in his European estate, and Wesker already standing over him. In the fight that follows, Jill and Wesker go out of a window over a cliff. She is declared dead.",
+  "d": "Chris and Jill enter Spencer's estate hoping to take Umbrella's surviving founder into custody. Wesker has already reached him. Their encounter ends when Jill tackles Wesker through a window to keep him from killing Chris.",
   "src": [
    "re5"
+  ],
+  "details": [
+   "Without a body, Chris can only list Jill as missing and presumed dead. The report is still on his mind when he sees a photograph of her three years later. The estate encounter is playable in Lost in Nightmares.",
+   "The records left inside the estate show Spencer preparing for a visit from someone he could no longer summon on ordinary terms. Wesker comes seeking an explanation for his own history. Chris and Jill arrive after that argument is already over, with Spencer dead and no witness left on his side of the room."
+  ],
+  "image": {
+   "alt": "Chris Redfield in Resident Evil 5",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/21690/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 5 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_5"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/21690/"
+   }
   ]
  },
  {
@@ -272,9 +686,28 @@
   "when": "March 2009",
   "era": "bsaa",
   "t": "Kijuju",
-  "d": "The BSAA sends Chris to Africa to stop a bioweapons deal. With his partner Sheva Alomar he goes after Tricell, Uroboros, and the man who has been behind it all along.",
+  "d": "Chris Redfield and Sheva Alomar are initially sent to intercept a dealer named Ricardo Irving. His movements point them toward Tricell and its work with Wesker. The pair also encounter a masked operative whose identity changes Chris's reason for staying on the mission.",
   "src": [
    "re5"
+  ],
+  "details": [
+   "The search takes them through settlements, wetlands and the remains of the Ndipaya site. The facilities there tie the immediate threat back to Umbrella's first research, even though Umbrella itself is already gone.",
+   "Sheva is a member of the BSAA's West Africa branch. Her contacts keep the operation moving after the initial team is lost, including Josh Stone, who later helps Jill get out. Chris entered Kijuju following an arms deal. Finding Jill changes both the goal of the mission and whom he needs to get home."
+  ],
+  "image": {
+   "alt": "Chris and Sheva in Kijuju",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/21690/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 5 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_5"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/21690/"
+   }
   ]
  },
  {
@@ -283,9 +716,24 @@
   "when": "2011",
   "era": "bsaa",
   "t": "The Eastern Slav Republic",
-  "d": "Leon goes into a civil war in Eastern Europe, against orders, after rumors of B.O.W.s on the battlefield. Both sides are using Plagas, and one of the rebels becomes an unlikely friend.",
+  "d": "Leon stays in the Eastern Slav Republic after being ordered to pull out. He ends up in the hands of rebels who have learned to direct Lickers. One of them, a former teacher named Sasha, is willing to take a risk Leon understands better than he likes.",
   "src": [
    "damnation"
+  ],
+  "details": [
+   "The conflict also reaches the presidential palace, where Ada is pursuing a separate mission. The film shows the effect of bioweapons on both a government and its opponents through the choices Leon and Sasha make.",
+   "The school is where Sasha lost his fiancée and students, and the reason JD is afraid he will go too far. The credits return to a school after the fighting. Sasha is in a wheelchair and the children passing him have an ordinary school day ahead of them."
+  ],
+  "image": {
+   "alt": "Leon and Sasha in Damnation key art",
+   "credit": "Film key art / Plex (illustrative)",
+   "url": "https://watch.plex.tv/movie/resident-evil-damnation"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Damnation story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Damnation"
+   }
   ]
  },
  {
@@ -294,9 +742,28 @@
   "when": "2011",
   "era": "bsaa",
   "t": "The island prison",
-  "d": "Claire and Moira Burton are taken during a TerraSave party and wake up in a prison on a remote island. Six months later Barry comes looking for his daughter, and finds a girl named Natalia.",
+  "d": "Claire and Moira wake wearing bracelets that track their reactions to fear. They make their way through the prison while a voice calling herself the Overseer watches and speaks through the bracelets. Their half of each episode follows the escape as it happens.",
   "src": [
    "rev2"
+  ],
+  "details": [
+   "Barry reaches the island months later after hearing Moira's distress message. His path through the same facilities shows what changed after Claire and Moira passed through. Natalia can sense threats he cannot see, so Barry relies on her even as he tries to protect her.",
+   "The portrait of Albert and Alex in the tower is one of the first things Barry and Natalia can put a name to. Claire and Moira had already learned that Neil Fisher helped arrange their abduction. By walking behind them through the same rooms, Barry pieces together both the betrayal and what Alex wanted from Natalia."
+  ],
+  "image": {
+   "alt": "Claire and Moira on the island",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/287290/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Revelations 2 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Revelations_2"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/287290/"
+   }
   ]
  },
  {
@@ -305,9 +772,28 @@
   "when": "2012 to 2013",
   "era": "bsaa",
   "t": "Tall Oaks, Lanshiang, Edonia",
-  "d": "A C-Virus attack strikes during the U.S. President's speech in Tall Oaks and spreads to China and Eastern Europe. Leon, Chris, Ada and a mercenary named Jake Muller each follow it to the same source.",
+  "d": "Resident Evil 6 starts in several places at once. Chris and Piers are in Edonia, where Jake and Sherry become targets. In Tall Oaks, Leon and Helena face an outbreak at the site of a presidential speech. Lanshiang brings those paths together later.",
   "src": [
    "re6"
+  ],
+  "details": [
+   "Ada's campaign follows the attempts to make her the apparent source of the attacks. The four campaigns show overlapping encounters from different angles, and the Edonia chapters predate much of the outbreak seen in the other campaigns.",
+   "Leon learns that the president intended to speak publicly about Raccoon City. The speech dies with him before he can deliver it. Helena has her own reasons for following Simmons, so their route out of Tall Oaks also becomes a search for evidence of who decided the speech could never happen."
+  ],
+  "image": {
+   "alt": "Leon and other agents in Resident Evil 6",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/221040/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 6 story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_6"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/221040/"
+   }
   ]
  },
  {
@@ -316,9 +802,24 @@
   "when": "2014",
   "era": "bsaa",
   "t": "Vendetta",
-  "d": "Chris tracks Glenn Arias, an arms dealer turned bioterrorist, from Mexico to New York. Rebecca, now a researcher, has a cure in progress, and Leon is talked into one more fight.",
+  "d": "A raid in Mexico leaves Chris the only survivor of his team. Glenn Arias has learned to direct infected people and is preparing a larger attack. Rebecca at first sees the effect from the lab, where she is developing a countermeasure.",
   "src": [
    "vendetta"
+  ],
+  "details": [
+   "Arias moves his plan to New York and takes Rebecca. Chris and Leon follow, one hoping to stop the man he has been hunting and the other pulled reluctantly back into the work. Rebecca's research is what gives them a way to save some of the infected.",
+   "Arias keeps a reminder of the wedding where he lost his fiancée and guests. His interest in Rebecca becomes clear when he brings her to his safe house, where he tries to stage a version of the ceremony. Chris has to find her there while the rest of the unit is still dealing with the outbreak outside."
+  ],
+  "image": {
+   "alt": "Chris, Rebecca and Leon in Vendetta key art",
+   "credit": "Film key art / Plex (illustrative)",
+   "url": "https://watch.plex.tv/movie/resident-evil-vendetta"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Vendetta story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Vendetta"
+   }
   ]
  },
  {
@@ -327,9 +828,24 @@
   "when": "2015",
   "era": "bsaa",
   "t": "Death Island",
-  "d": "Infections spread around San Francisco and lead back to Alcatraz. Leon, Chris, Jill, Claire and Rebecca end up on the same island for the first time.",
+  "d": "The first reports do not suggest a single cause. Jill is investigating outbreaks in San Francisco, while Claire's work with TerraSave takes her to a suspected connection at Alcatraz. Chris and Rebecca run down the possibility that the victims were infected deliberately.",
   "src": [
    "deathisland"
+  ],
+  "details": [
+   "On the island the cases meet Leon's search for a missing scientist. The plot reaches back to a 1998 evacuation and one survivor's account of the orders he was given. That history explains why the person behind the attack chose this particular group.",
+   "The missing scientist, Antonio Taylor, is brought to the prison. Inside, Dylan links his grievance to the orders that cost his unit their lives and names the alliance that let him put the attack together. Jill survives long enough for Rebecca to reach the others. The group leaves as survivors of the original investigation and of the trap laid for them."
+  ],
+  "image": {
+   "alt": "Death Island ensemble artwork",
+   "credit": "Film key art / Plex (illustrative)",
+   "url": "https://watch.plex.tv/movie/resident-evil-death-island"
+  },
+  "references": [
+   {
+    "name": "Resident Evil: Death Island story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil%3A_Death_Island"
+   }
   ]
  },
  {
@@ -338,9 +854,28 @@
   "when": "July 2017",
   "era": "winters",
   "t": "The Baker house",
-  "d": "Ethan Winters gets a message from his wife Mia, missing for three years, and drives to a plantation in Dulvey, Louisiana. The Baker family welcomes him to the family.",
+  "d": "Ethan follows Mia's message to the Bakers' property instead of bringing a team or waiting for the police. He finds a house people have been living in, with ordinary objects left around the rooms, even as the family makes it impossible for him to leave.",
   "src": [
    "re7"
+  ],
+  "details": [
+   "Mia's part of the story later fills in the missing years and connects the house to a wreck nearby. That second point of view gives the family a history before Ethan arrived and changes the meaning of the dinner scene.",
+   "Ethan meets Jack again in a vision that takes place outside the rush of the fights. Jack remembers taking a girl in after the wreck and asks Ethan to free the family. The request comes from the same man who was trying to kill him in the hall downstairs."
+  ],
+  "image": {
+   "alt": "The Baker house at night",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/418370/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil 7: Biohazard story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_7%3A_Biohazard"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/418370/"
+   }
   ]
  },
  {
@@ -349,9 +884,28 @@
   "when": "2017",
   "era": "winters",
   "t": "Not a Hero, End of Zoe",
-  "d": "Chris, now with a reformed Umbrella, goes into the mines under the Baker estate after Lucas. Elsewhere in the swamp, Zoe's uncle Joe goes after the people who hurt his family.",
+  "d": "Chris Redfield works with the organization using the Blue Umbrella name and follows Lucas Baker into the mines. He finds a network still interested in what happened on the estate, even after Ethan and Mia have been extracted.",
   "src": [
    "re7dlc"
+  ],
+  "details": [
+   "End of Zoe follows another corner of the same cleanup. Joe Baker discovers Zoe in the swamp and tries to get her help. The two episodes stay with the people left behind once the main game's rescue is over.",
+   "Chris finds other soldiers captured by Lucas. Their fate gives the cleanup an immediate cost that Ethan never saw. Joe's search has a different landmark in the swamp: the wrecked paddle steamer, where it becomes clear that Zoe is still close to the rest of the family."
+  ],
+  "image": {
+   "alt": "Chris Redfield in the woods",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/564190/"
+  },
+  "references": [
+   {
+    "name": "RE7: Not a Hero + End of Zoe story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_7%3A_Biohazard"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/564190/"
+   }
   ]
  },
  {
@@ -360,9 +914,28 @@
   "when": "February 2021",
   "era": "winters",
   "t": "The village",
-  "d": "A few years after Louisiana, Ethan's new life in Europe is torn apart, his baby daughter Rose is taken, and he wakes in a snowbound village ruled by Mother Miranda and her four lords.",
+  "d": "Ethan searches for Rose through the four territories around the village. Their rulers serve Mother Miranda, but each keeps a separate domain. Finding what happened to his daughter means following the pieces of the same plan through all four places.",
   "src": [
    "village"
+  ],
+  "details": [
+   "Chris has his own reason for arriving, which Ethan learns late. Miranda's records also put the village in a much longer history and explain how a place so isolated could have influenced someone as far away as Spencer.",
+   "The Duke recognizes what is inside the first flask Ethan brings him. That turns four errands across the village into a single search, with each flask another piece of Rose. By the time Ethan reaches Heisenberg's factory, he has enough of the plan to know what Miranda stands to lose if Rose leaves."
+  ],
+  "image": {
+   "alt": "The snowbound village and castle in the distance",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/1196590/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil Village story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/1196590/"
+   }
   ]
  },
  {
@@ -371,20 +944,62 @@
   "when": "2037",
   "era": "future",
   "t": "Shadows of Rose",
-  "d": "Rose Winters, now sixteen, wants to be rid of the powers she was born with. She goes into the memories of the Megamycete looking for a cure, and finds a voice guiding her.",
+  "d": "Sixteen years after the village, Rose is offered a chance to get rid of her abilities by looking for a crystal inside the Megamycete's stored memories. She finds places she has never been to, populated by people and things shaped by what the organism remembers.",
   "src": [
    "shadowsofrose"
+  ],
+  "details": [
+   "A voice calling itself Michael helps her make sense of that world. His identity turns the search into a chance for Rose to learn something about her family, before deciding what she wants to carry out with her.",
+   "Rose revisits Castle Dimitrescu and a version of the Beneviento house. One room stages old classmates' cruelty with dolls in their place. Those memories belong to her, which makes the deeper chambers feel less like a tour of places her father once walked through."
+  ],
+  "image": {
+   "alt": "Rose Winters in the Winters’ Expansion",
+   "credit": "Capcom / Steam screenshot",
+   "url": "https://store.steampowered.com/app/1731080/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil Village story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Village"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/1731080/"
+   }
   ]
  },
  {
   "id": "requiem",
-  "k": "2026",
-  "when": "The present",
+  "k": "2026-10",
+  "when": "October 2026",
   "era": "now",
   "t": "Requiem",
-  "d": "Grace Ashcroft, an FBI analyst and Alyssa Ashcroft's daughter, investigates a string of mysterious deaths. The trail leads her toward the ruins of Raccoon City.",
+  "d": "The investigation begins at the Wrenwood Hotel, where Alyssa Ashcroft was killed eight years earlier. Grace finds a disk left by her mother. Leon investigates the same deaths from the DSO side, with help from Sherry Birkin, and has his own reason for following the case.",
   "src": [
    "requiem"
+  ],
+  "details": [
+   "The trail moves through Rhodes Hill Chronic Care Center and back to the quarantined ruins of Raccoon City. The recordings Alyssa left behind clarify what Spencer intended for Elpis and why Grace was brought into his life. Requiem revisits the consequences of the 1998 destruction through two people still living with them.",
+   "Alyssa had survived Raccoon City as a reporter. At the hotel, Grace is following something her mother left behind years later. The case can move from a family recording to the ruins without losing that thread: Alyssa was already carrying part of the city's history when she went to Wrenwood."
+  ],
+  "image": {
+   "alt": "A report being examined in Requiem",
+   "credit": "Capcom / Steam screenshot (illustrative)",
+   "url": "https://store.steampowered.com/app/3764200/"
+  },
+  "references": [
+   {
+    "name": "Resident Evil Requiem story overview",
+    "url": "https://en.wikipedia.org/wiki/Resident_Evil_Requiem"
+   },
+   {
+    "name": "Capcom’s Requiem overview",
+    "url": "https://www.residentevil.com/requiem/en-us/"
+   },
+   {
+    "name": "Capcom’s title page",
+    "url": "https://store.steampowered.com/app/3764200/"
+   }
   ]
  }
 ]
