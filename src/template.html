@@ -231,15 +231,17 @@ main .wrap { padding-block: 32px 96px; }
 .year::after { content: ""; flex: 1; height: 1px; background: var(--line-2); }
 
 /* ---------- A file: an open band ---------- */
-.row { position: relative; display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 24px; align-items: start; padding: 24px 8px; border-top: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: auto 220px; transition: background-color var(--d2) var(--ease), opacity var(--d3) var(--ease), transform var(--d3) var(--ease); }
+.row { --cover-width: 104px; --check-gap: 8px; position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 16px; align-items: start; padding: 24px 8px; border-top: 1px solid var(--line); content-visibility: auto; contain-intrinsic-size: auto 220px; transition: background-color var(--d2) var(--ease), opacity var(--d3) var(--ease), transform var(--d3) var(--ease); }
 .rows > .row:last-child, .rows > .row:has(+ .year) { border-bottom: 1px solid var(--line); }
 .rows > .year + .row { border-top-color: transparent; }
 .row:hover { background-color: rgba(255,255,255,.018); }
+.row[aria-current="true"] { background-image: linear-gradient(90deg, #aa692627, #8b54220d 42%, transparent 74%); }
+.row[aria-current="true"]::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 3px; background: var(--marker); pointer-events: none; }
 .row.flash { animation: flash 1.4s var(--ease); }
 @keyframes flash { from { box-shadow: inset 0 0 0 2px var(--caution); } to { box-shadow: inset 0 0 0 2px transparent; } }
 .row.leaving { opacity: 0; transform: scale(.98); }
-.cover { position: relative; overflow: hidden; width: 104px; aspect-ratio: 5 / 7; max-width: 100%; padding: 0; border: 0; background: var(--surface-2); cursor: pointer; outline: 1px solid var(--line-2); outline-offset: 4px; transition: outline-color var(--d1) var(--ease); }
-.cover:hover { outline-color: var(--ink-2); }
+.row-media { display: flex; gap: var(--check-gap); align-items: center; }
+.cover { position: relative; overflow: hidden; width: var(--cover-width); aspect-ratio: 5 / 7; background: var(--surface-2); outline: 1px solid var(--line-2); outline-offset: 4px; }
 .cover img { position: relative; z-index: 1; width: 100%; height: 100%; object-fit: cover; display: block; transition: filter var(--d3) var(--ease); }
 .row.is-done .cover img { filter: grayscale(.85) brightness(.5) sepia(.3); }
 .ph { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 8px; font-family: var(--f-display); font-size: var(--fs-s); line-height: 1.1; color: var(--ink-2); background: var(--tex-card) 0 0 / 256px, #1a1312; }
@@ -255,35 +257,31 @@ main .wrap { padding-block: 32px 96px; }
 .meta { display: flex; gap: 4px 16px; flex-wrap: wrap; align-items: center; font-size: var(--fs-s); color: var(--muted); }
 .meta .cat { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-2); }
 .meta .yr { color: var(--brass); font-weight: 600; }
-.row-head, .tags { display: flex; flex-wrap: wrap; align-items: center; }
-.row-head { gap: 4px 12px; }
-.tags { gap: 4px 6px; }
+.row-head { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
 .title { margin: 0; min-width: 0; font-family: var(--f-display); font-weight: 400; font-size: 30px; line-height: 1.08; text-wrap: balance; overflow-wrap: anywhere; }
 .row.is-done .title { color: var(--ink-2); }
 .tlink { background: none; border: 0; padding: 0; margin: 0; cursor: pointer; text-align: left; font: inherit; }
 .tlink:hover { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-decoration-color: var(--line-2); text-underline-offset: 4px; }
 .tag { display: inline-block; font-family: var(--f-ui); font-size: var(--fs-xs); line-height: 20px; color: var(--muted); border: 1px solid var(--line-2); padding: 0 8px; }
-.tag.side { color: var(--caution); border-color: color-mix(in srgb, var(--caution) 35%, transparent); }
+.tag.side { color: var(--caution); background: color-mix(in srgb, var(--caution) 11%, var(--bg-2)); border-color: color-mix(in srgb, var(--caution) 30%, var(--line)); }
 .rl-mini { display: none; }
 .note { margin: 0; color: var(--ink-2); font-size: var(--fs-m); line-height: 1.65; max-width: 62ch; }
 .chips { display: flex; gap: 8px 12px; flex-wrap: wrap; align-items: center; }
-.pc { display: inline-flex; align-items: center; gap: 8px; font-size: var(--fs-s); color: var(--ink-2); }
+.pc { display: inline-flex; align-items: center; gap: 6px; max-width: 100%; padding: 1px 8px; font-size: var(--fs-s); color: var(--ink-2);
+  background: color-mix(in srgb, var(--dc, var(--muted)) 8%, var(--bg-2)); border: 1px solid color-mix(in srgb, var(--dc, var(--muted)) 30%, var(--line)); }
 .pc.native { --dc: #4ccb72; } .pc.remaster { --dc: #4ab8a6; } .pc.recomp { --dc: var(--caution); }
 .pc.emu { --dc: #9aa2d6; } .pc.dead { --dc: var(--danger); } .pc.mobile { --dc: var(--muted); }
-/* Completion sits with the title, with a separate inked check animation. */
+/* The check is centered on the cover with a larger hit area around the square. */
 .meta .when { color: var(--brass); }
-.check { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 4px 9px 4px 4px;
-  cursor: pointer; background: transparent; border: 1px solid transparent; color: var(--ink-2);
-  font-size: var(--fs-s); white-space: nowrap; transition: border-color var(--d1) var(--ease), color var(--d1) var(--ease); }
-.check:hover { border-color: var(--line-2); color: var(--ink); }
+.check { display: grid; place-items: center; flex: none; width: 44px; height: 44px; padding: 0;
+  cursor: pointer; background: none; border: 0; }
 .check:active { transform: translateY(1px); }
-.check-icon { display: grid; place-items: center; width: 27px; height: 27px; border: 1px solid var(--line-2);
+.check-icon { display: grid; place-items: center; width: 30px; height: 30px; border: 1px solid var(--line-2);
   transition: background-color var(--d2) var(--ease), border-color var(--d2) var(--ease); }
 .check:hover .check-icon { border-color: var(--ink-2); }
 .check svg { width: 17px; height: 17px; stroke: var(--muted); stroke-width: 2; fill: none; transition: stroke var(--d2) var(--ease); }
 .check svg path { stroke-linecap: round; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset var(--d3) var(--ease); }
 .check:hover svg path { stroke-dashoffset: .53; }
-.row.is-done .check { color: var(--brass); }
 .row.is-done .check-icon { background: var(--blood); border-color: var(--blood); }
 .row.is-done .check svg { stroke: #fff; }
 .row.is-done .check svg path { stroke-dashoffset: 0; }
@@ -336,7 +334,7 @@ main .wrap { padding-block: 32px 96px; }
 
 .pcbody { min-width: 0; align-self: start; padding: 14px 16px; display: grid; gap: 9px; color: var(--paper-ink); font-size: 14px; line-height: 1.5; background: linear-gradient(110deg, #352b22, #28211b 70%); border: 1px solid #5c4736; border-left: 3px solid #8d6748; }
 @media (min-width: 901px) {
-  .row.has-file { grid-template-columns: 86px minmax(0, 1.1fr) minmax(270px, .95fr); gap: 17px; }
+  .row.has-file { --cover-width: 86px; grid-template-columns: auto minmax(0, 1.1fr) minmax(270px, .95fr); }
   .pcbody { max-height: min(320px, 60vh); overflow: auto; scrollbar-gutter: stable; }
 }
 .pcbody h4 { margin: 0; font-size: var(--fs-s); font-weight: 700; color: var(--paper-red); }
@@ -371,13 +369,13 @@ details.hate .rows { padding: 0 16px; }
 .aside h3 { margin: 0; font-size: var(--fs-s); color: var(--brass); font-weight: 500; }
 .aside b { color: var(--ink); font-weight: 600; }
 /* compact rows */
-.row.compact:not(.open) { grid-template-columns: 56px minmax(0, 1fr); gap: 12px; padding: 8px; align-items: center; contain-intrinsic-size: auto 92px; }
-.row.compact:not(.open) .cover { width: 56px; outline: 0; }
+.row.compact:not(.open) { --cover-width: 56px; grid-template-columns: auto minmax(0, 1fr); gap: 12px; padding: 8px; align-items: center; contain-intrinsic-size: auto 92px; }
+.row.compact:not(.open) .cover { outline: 0; }
 .row.compact:not(.open) .stamp { max-width: calc(100% - 2px); padding: 1px; border-width: 1px;
   font-size: var(--fs-xs); font-stretch: 62%; letter-spacing: 0; }
 .row.compact:not(.open) .body { gap: 0; }
 .row.compact:not(.open) .meta { order: 2; font-size: var(--fs-s); line-height: 1.4; gap: 0 12px; }
-.row.compact:not(.open) .row-head { order: 1; gap: 0 10px; }
+.row.compact:not(.open) .row-head { order: 1; }
 .row.compact:not(.open) .title { font-size: 20px; line-height: 1.2; text-wrap: wrap; }
 .row.compact:not(.open) .tag { line-height: 18px; }
 .row.compact:not(.open) :is(.note, .chips, .fbar, .pcbody, .mine, .rate-line, .note-edit, .row-lore, [data-rl]:empty) { display: none; }
@@ -425,7 +423,7 @@ details.hate .rows { padding: 0 16px; }
   .file-settings { grid-column: 1 / -1; grid-row: 2; display: grid; grid-template-columns: 1.18fr .88fr 1.08fr; margin: 0; }
 }
 @media (max-width: 700px), (pointer: coarse) {
-  .file-settings select, .file-tools .btn, .route-options select, .lore-bar select, .seg button, .tog, .fbtn, .check, .rchip, .lp-nav .btn { min-height: 44px; }
+  .file-settings select, .file-tools .btn, .route-options select, .lore-bar select, .seg button, .tog, .fbtn, .rchip, .lp-nav .btn { min-height: 44px; }
   .file-tools .btn.sq, .lp-nav .btn { min-width: 44px; }
   .route-settings summary { min-height: 44px; padding-block: 10px; }
 }
@@ -718,8 +716,8 @@ body.lore-sheet-open .toast { display: none; }
   .next .th { width: 28px; height: 39px; }
   .next .t { font-size: 17px; overflow-wrap: anywhere; }
   .bar { margin-top: 17px; }
-  .row { grid-template-columns: 72px minmax(0, 1fr); gap: 16px; padding: 20px 0; }
-  .cover { width: 72px; outline-offset: 3px; }
+  .row { --cover-width: 68px; --check-gap: 3px; gap: 10px; padding: 20px 0; }
+  .cover { outline-offset: 3px; }
   .stamp { font-size: var(--fs-xs); padding-inline: 3px; }
   .title { font-size: 24px; }
   .tier { grid-template-columns: 84px minmax(0, 1fr); }
@@ -737,6 +735,7 @@ body.lore-sheet-open .toast { display: none; }
   .a .rt { grid-column: 2; justify-self: start; text-align: left; }
 }
 @media (max-width: 480px) {
+  .row > .pcbody { grid-column: 1 / -1; }
   .file-settings select { padding-inline: 3px; }
   .tab .lg { display: none; }
   .tab .sm { display: inline; }
@@ -1203,6 +1202,10 @@ body.lore-sheet-open .toast { display: none; }
     tips: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19c0-8 6-14 14-14 0 8-6 14-14 14z"/><path d="M5 19l8-8"/></svg>',
     trivia: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h5a3 3 0 0 1 3 3v11a2 2 0 0 0-2-2H4z"/><path d="M20 5h-5a3 3 0 0 0-3 3v11a2 2 0 0 1 2-2h6z"/></svg>',
     note: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg>',
+    pin: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m13 3 8 8-4 1-2 2v4l-9-9h4l2-2zM10 14l-6 6"/></svg>',
+    unpin: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m13 3 8 8-4 1-2 2m0 4-9-9h3m1 5-6 6M3 3l18 18"/></svg>',
+    skip: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 9 6-9 6zM18 6v12"/></svg>',
+    unskip: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5-5 5 5 5M4 10h11a5 5 0 0 1 0 10h-3"/></svg>',
     chev: '<svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
     up: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>',
     down: '<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>',
@@ -1274,7 +1277,7 @@ body.lore-sheet-open .toast { display: none; }
   function rowRoute(it) {
     if (isDone(it)) return '';
     const id = it.id, on = onRoute(it), pinned = state.route.pin === id;
-    const button = (action, label) => `<button type="button" class="fbtn" data-route-action="${action}" data-id="${id}">${label}</button>`;
+    const button = (action, label) => `<button type="button" class="fbtn" data-route-action="${action}" data-id="${id}">${ICON[action]}<span>${label}</span></button>`;
     if (state.route.skipped[id]) return button('unskip', 'Return to route');
     return button(pinned ? 'unpin' : 'pin', pinned ? 'Unpin from up next' : on ? 'Pin as up next' : 'Add to route and pin')
       + (on ? button('skip', 'Skip on route') : '');
@@ -1291,29 +1294,31 @@ body.lore-sheet-open .toast { display: none; }
   }
   function rowHTML(it) {
     const done = isDone(it), compact = state.prefs.density === 'compact', open = state.ui.expanded.has(it.id);
-    const tags = [];
-    if (it.tag) tags.push(`<span class="tag">${esc(it.tag)}</span>`);
-    if (it.tier === 'side') tags.push(`<span class="tag side">Side story</span>`);
     const files = filesOf(it), cur = files.find(f => f.k === openFile[it.id]);
     const acts = `<div class="fbar">${files.map(f => `<button class="fbtn" type="button" data-file="${it.id}" data-k="${f.k}" aria-expanded="${cur === f}"${cur === f ? ` aria-controls="details-${it.id}"` : ''}>${ICON[f.k]}<span>${f.n}</span>${f.c ? `<small>${f.c}</small>` : ''}${ICON.chev}</button>`).join('')}<button class="fbtn" type="button" data-note-open="${it.id}">${ICON.note}<span>${state.note[it.id] ? 'Edit note' : 'Add note'}</span></button>${rowRoute(it)}</div>`;
     const panel = cur ? `<aside id="details-${it.id}" class="pcbody" tabindex="0" aria-label="${esc(cur.n)} for ${esc(it.title)}">${cur.body()}</aside>` : '';
     const len = lenText(it), r = RATE[ratingFor(it.id)];
-    const status = it.cat === 'game' ? 'Cleared' : 'Watched';
+    const mark = `Mark ${VERB[it.cat].toLowerCase()}`;
     const title = compact
       ? `<button class="tlink" type="button" data-expand="${it.id}" aria-expanded="${open}">${esc(it.title)}</button>`
       : esc(it.title);
     return `
     <article class="row cc-${it.cat}${cur ? ' has-file' : ''}${done ? ' is-done' : ''}${compact ? ' compact' : ''}${compact && open ? ' open' : ''}" id="item-${it.id}" data-id="${it.id}">
-      <div class="cover" aria-hidden="true">${cover(it)}<span class="stamp">${VERB[it.cat]}</span></div>
+      <div class="row-media">
+        <button class="check" type="button" data-toggle aria-pressed="${done}" aria-label="${mark}: ${esc(fileName(it))}" title="${done ? 'Undo completion' : mark}">
+          <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" pathLength="1"/></svg></span>
+        </button>
+        <div class="cover" aria-hidden="true">${cover(it)}<span class="stamp">${VERB[it.cat]}</span></div>
+      </div>
       <div class="body">
-        <div class="meta"><span class="cat"><i class="dot"></i>${CAT[it.cat]}</span><span class="yr num">${year(it)}</span><span>${esc(it.plat)}</span>${len ? `<span class="num">${len}</span>` : ''}${done ? `<span class="when num">${fmtDate(state.done[it.id])}</span>` : ''}</div>
+        <div class="meta">
+          <span class="cat"><i class="dot"></i>${CAT[it.cat]}</span><span class="yr num">${year(it)}</span><span>${esc(it.plat)}</span>${len ? `<span class="num">${len}</span>` : ''}
+          ${it.tier === 'side' ? '<span class="tag side">Side story</span>' : ''}
+          ${done ? `<span class="when num">${fmtDate(state.done[it.id])}</span>` : ''}
+        </div>
         <div class="row-head">
           <h3 class="title">${title}${r ? `<span class="rl-mini t${r.v}" title="${esc(r.n)}">${r.k}</span>` : ''}</h3>
-          <button class="check" type="button" data-toggle aria-pressed="${done}" aria-label="Mark ${status.toLowerCase()}: ${esc(fileName(it))}">
-            <span class="check-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12.5l5 5L20 6.5" pathLength="1"/></svg></span>
-            <span>${done ? status : 'Mark ' + status.toLowerCase()}</span>
-          </button>
-          ${tags.length ? `<div class="tags">${tags.join('')}</div>` : ''}
+          ${it.tag ? `<span class="tag">${esc(it.tag)}</span>` : ''}
         </div>
         ${it.note ? `<p class="note">${esc(it.note)}</p>` : ''}
         ${it.pc ? `<div class="chips"><span class="pc ${it.pc[0]}"><i class="dot"></i>${esc(it.pc[1])}</span></div>` : ''}
@@ -1397,12 +1402,15 @@ body.lore-sheet-open .toast { display: none; }
       <div><b>Resident Evil Veronica</b>, Capcom's remake of Code: Veronica, was revealed in June 2026. Capcom lists a 2027 release window.</div>
       <div><b>Requiem story DLC</b> is reportedly in development, also without a date.</div></aside>`;
     $('#list').innerHTML = html;
+    syncCurrentRow(currentFile());
     renderCounts(); renderFilterBar();
   }
   function refreshRow(id) {
     const old = document.getElementById('item-' + id); if (!old) return null;
     const t = document.createElement('div'); t.innerHTML = rowHTML(BY_ID[id]).trim();
-    const el = t.firstElementChild; old.replaceWith(el); return el;
+    const el = t.firstElementChild;
+    if (old.hasAttribute('aria-current')) el.setAttribute('aria-current', 'true');
+    old.replaceWith(el); return el;
   }
   // move the rating tray to another row (or close it), redrawing the row it leaves
   function setRating(id) {
@@ -1417,6 +1425,14 @@ body.lore-sheet-open .toast { display: none; }
 
   const currentFile = () => ITEMS.find(i => state.route.pin === i.id && counted(i) && !isDone(i))
     || ITEMS.find(i => counted(i) && !isDone(i));
+
+  function syncCurrentRow(file) {
+    const previous = $('#list .row[aria-current="true"]');
+    const next = file ? document.getElementById('item-' + file.id) : null;
+    if (previous === next) return;
+    previous?.removeAttribute('aria-current');
+    next?.setAttribute('aria-current', 'true');
+  }
 
   const NEXT_LABELS = { game: 'Next game', live: 'Next live action', anim: 'Next animated' };
   function renderMap(current, popId) {
@@ -1473,6 +1489,7 @@ body.lore-sheet-open .toast { display: none; }
     const left = Math.round(pool.filter(i => !isDone(i)).reduce((a, i) => a + hours(i), 0));
     $('#stats').innerHTML = `<span><b>${done}</b> of ${pool.length} on route</span><span><b>${left} h</b> left</span>`;
     const nxt = currentFile();
+    syncCurrentRow(nxt);
     renderMap(nxt, popId);
     renderNext(nxt);
     const rated = ITEMS.filter(i => ratingFor(i.id)).length;
@@ -1494,7 +1511,7 @@ body.lore-sheet-open .toast { display: none; }
          ${nxt.logline ? `<p class="hero-line">${esc(nxt.logline)}</p>` : ''}
          <span class="y num"><span>${year(nxt)}</span><span>${esc(nxt.plat)}</span>${lenText(nxt) ? `<span>${lenText(nxt)}</span>` : ''}</span>
          <div class="hero-actions"><button class="btn primary" type="button" data-jump="${nxt.id}">View file</button>
-         <button class="btn quiet" type="button" data-route-action="skip" data-id="${nxt.id}">Skip on route</button></div>`
+         <button class="btn quiet" type="button" data-route-action="skip" data-id="${nxt.id}">${ICON.skip}<span>Skip on route</span></button></div>`
       : `<span class="k">${pool.length ? 'Route complete' : 'Route paused'}</span><p class="tt">${pool.length ? 'All route files completed' : 'No active route files'}</p>`;
   }
 
