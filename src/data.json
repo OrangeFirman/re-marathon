@@ -11,10 +11,21 @@
   "hrs": 5,
   "wiki": "Sweet Home (video game)",
   "pc": [
-   "emu",
-   "Emulation"
+   "recomp",
+   "Fan PC port"
   ],
-  "how": "Mesen (or any NES emulator) plus the English fan-translation patch.",
+  "how": "SHRP, the native recompilation below, built from your own Sweet Home (J) ROM plus the English fan patch (Patch 1.00 by Gaijin Productions, SH100.IPS, from Zophar's Domain). It has no public release yet, so build it from source (Python 3 and Git) or play in Mesen, or any NES emulator, with the same patch.",
+  "mods": [
+   {
+    "n": "SHRP: Sweet Home Recompilation Project",
+    "d": "The main pick: a native Windows build recompiled on your PC from your own ROM, with the English patch applied in memory. Gamepad-friendly pause menu, remappable controls, save states, fast-forward and an optional wide layout with party panels. Still in development.",
+    "by": "OrangeFirman",
+    "src": "gh:OrangeFirman/SHRP",
+    "commit": "2026-12-02",
+    "upd": "2026-12-02",
+    "kind": "commit"
+   }
+  ],
   "note": "The Capcom horror RPG that RE1 started life as a remake of. Slow door transitions, a tight inventory, notes written in blood: the DNA is all here.",
   "trivia": [
    "It's based on Kiyoshi Kurosawa's 1989 horror film of the same name, released alongside it in Japan.",

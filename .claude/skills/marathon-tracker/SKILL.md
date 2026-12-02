@@ -17,7 +17,7 @@ A static page: `src/build.py` injects `src/data.json`, `src/quiz.json`, `src/lor
 | Files view (rows, compact mode, search and filters, paper sheets, notes) | `rowHTML()`, `renderFiles()`, `filesOf()`, `visible()` |
 | Tier lists (tap or drag and drop) | `renderTiers()`, the `drag` object and pointer handlers below it |
 | Records (a Steam-style achievements list) | `RECS`, `renderRecords()` |
-| Timeline (the helix, spoiler gating) | `LORE`, `ERAS`, `helixSVG()`, `drawHelix()`, `lorePanel()` |
+| Timeline (the strand, scrubber, spoiler gating) | `LORE`, `ERAS`, `STRAND_FS` (WebGL tissue and venom goo), `strandX()` (must match the shader's `sx()`), `paintNodes()`, `renderScrub()`, `lorePanel()`, `sealedRecord()` |
 | Larp Test quiz | `startQuiz()` onward; questions come from `make_quiz.py` → `quiz.json` |
 | Saving | `persist()` (localStorage, plus the artifact `db` capability when present), the save code `REM1:` (old codes must keep loading) |
 
@@ -53,7 +53,7 @@ Covers live in `images/<id>.jpg` (`fetch_covers.py`, from Wikipedia). Hero banne
 Things that made the page crawl before: `backdrop-filter`, `background-attachment: fixed`, SVG `feTurbulence` used as a background, SVG filters over a tall area, canvas `shadowBlur`, and redrawing large SVG on every interaction. Instead:
 - Textures are static image files.
 - The vignette is a fixed pseudo-element.
-- The timeline is rasterized once to an `<img>` from a Blob URL, and selection only moves an HTML marker.
+- The timeline strand is a WebGL fragment shader rendered below device resolution, paused offscreen and when the tab is hidden, and `tuneGL()` lowers its resolution if frames slip past ~29 ms. Add `?strandfixed` to the URL to turn the tuner off for screenshots. The 2D ribbons are the no-WebGL fallback.
 - Rows use `content-visibility: auto`.
 - The ECG draws its grid once to an offscreen canvas and fakes its glow with a wide translucent stroke.
 
