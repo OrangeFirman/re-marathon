@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title>Resident Evil Marathon</title>
+  <rect width="64" height="64" rx="10" fill="#141210"/>
+  <rect x="3" y="3" width="58" height="58" rx="8" fill="none" stroke="#c7a57a" stroke-width="2"/>
+  <path d="M17 51V13h16c10 0 16 5 16 13 0 6-3 10-9 12l11 13H40L30 40h-4v11Zm9-20h6c5 0 8-2 8-5s-3-5-8-5h-6Z" fill="#d83228"/>
+  <path d="M14 54 50 10" stroke="#eee4d3" stroke-width="2" opacity=".8"/>
+</svg>
