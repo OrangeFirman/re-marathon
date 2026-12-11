@@ -2,3 +2,4 @@ __pycache__/
 *.pyc
 .claude/settings.local.json
 .claude/skills/*/scripts/.profile/
+src/template.before-strand.html

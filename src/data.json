@@ -14,16 +14,18 @@
    "recomp",
    "Fan PC port"
   ],
-  "how": "SHRP, the native recompilation below, built from your own Sweet Home (J) ROM plus the English fan patch (Patch 1.00 by Gaijin Productions, SH100.IPS, from Zophar's Domain). It has no public release yet, so build it from source (Python 3 and Git) or play in Mesen, or any NES emulator, with the same patch.",
+  "how": "SHRP is now available as a public Windows release. Download SHRP 0.4.1 from GitHub, unzip it, choose your own Sweet Home (J) ROM and either Gaijin Productions' Patch 1.00 or JMN and TheSiege's English Translation 2.0, then choose Play. The launcher recompiles the game locally and does not include game code. You can also build from source or play the patched ROM in Mesen or another NES emulator.",
   "mods": [
    {
     "n": "SHRP: Sweet Home Recompilation Project",
-    "d": "The main pick: a native Windows build recompiled on your PC from your own ROM, with the English patch applied in memory. Gamepad-friendly pause menu, remappable controls, save states, fast-forward and an optional wide layout with party panels. Still in development.",
+    "d": "Public Windows release. SHRP recompiles Sweet Home on your PC from your own ROM, with support for Gaijin Productions' Patch 1.00 and JMN and TheSiege's English Translation 2.0. It includes gamepad controls, remapping, save states, fast-forward, a connected map, lighting, CRT effects, and a widescreen layout with party panels.",
     "by": "OrangeFirman",
     "src": "gh:OrangeFirman/SHRP",
-    "commit": "2026-12-02",
-    "upd": "2026-12-02",
-    "kind": "commit"
+    "url": "https://github.com/OrangeFirman/SHRP/releases/latest",
+    "commit": "2026-12-07",
+    "upd": "2026-12-07",
+    "kind": "release",
+    "ver": "v0.4.1"
    }
   ],
   "note": "The Capcom horror RPG that RE1 started life as a remake of. Slow door transitions, a tight inventory, notes written in blood: the DNA is all here.",
